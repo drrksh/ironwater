@@ -1,0 +1,11 @@
+hand_size: 6                    # must be even, or the last draws of an era come out uneven
+wildcards_in_hand_max: 1        # Scout is only allowed while holding fewer than this
+rounds_per_era: {2: 9, 3: 9, 4: 8}
+# Copies of each card in the deck, by number of players. Only towns in open regions get cards.
+# At the start of an era the deck is shuffled and cut, unseen, to exactly the number of
+# cards the era needs: players x (2 x rounds), minus one per player in the River era.
+town_copies: {2: 2, 3: 2, 4: 2}
+industry_copies:
+  2: {colliery: 3, forge: 2, teahouse: 3, loom: 4, kiln: 2, glassworks: 2}
+  3: {colliery: 4, forge: 4, teahouse: 5, loom: 6, kiln: 3, glassworks: 4}
+  4: {colliery: 5, forge: 4, teahouse: 6, loom: 7, kiln: 4, glassworks: 4}

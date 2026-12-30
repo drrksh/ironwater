@@ -1,0 +1,92 @@
+# The delta. Coordinates are for drawing only (canvas 1200 x 900, north at the top).
+# sites: each entry is one building site; the list says which industries fit there.
+canvas: [1200, 900]
+
+regions:            # a region is open when players >= min_players
+  uplands:   {name: Uplands,       min_players: 2}
+  midriver:  {name: Midriver,      min_players: 2}
+  coast:     {name: Lantern Coast, min_players: 2}
+  west_arm:  {name: West Arm,      min_players: 3}
+  east_fens: {name: East Fens,     min_players: 4}
+
+towns:
+  cinderfall:      {name: Cinderfall,      region: uplands,   at: [330, 120], sites: [[colliery], [colliery, forge], [kiln]]}
+  rookscar:        {name: Rookscar,        region: uplands,   at: [560, 90],  sites: [[colliery], [forge]]}
+  nine_wells:      {name: Nine Wells,      region: uplands,   at: [800, 140], sites: [[teahouse], [colliery, loom]]}
+  tallow_hill:     {name: Tallow Hill,     region: uplands,   at: [480, 235], sites: [[colliery], [forge, kiln]]}
+  weir_end:        {name: Weir End,        region: midriver,  at: [700, 265], sites: [[colliery, forge], [loom, kiln]]}
+  old_ferry:       {name: Old Ferry,       region: midriver,  at: [275, 320], sites: [[loom], [teahouse]]}
+  forkwater:       {name: Forkwater,       region: midriver,  at: [560, 390], sites: [[forge], [loom, glassworks], [teahouse, kiln]]}
+  copperlamp:      {name: Copperlamp,      region: midriver,  at: [790, 410], sites: [[forge, glassworks], [kiln]]}
+  millers_rest:    {name: "Miller's Rest", region: midriver,  at: [410, 470], sites: [[loom], [teahouse, loom]]}
+  lanternquay:     {name: Lanternquay,     region: coast,     at: [625, 590], sites: [[loom, glassworks], [loom, kiln], [teahouse, forge]]}
+  saltpan:         {name: Saltpan,         region: coast,     at: [520, 755], sites: [[glassworks], [colliery, kiln]]}
+  shellhaven:      {name: Shellhaven,      region: coast,     at: [830, 635], sites: [[loom, glassworks], [teahouse, loom]]}
+  heronsgate:      {name: Heronsgate,      region: west_arm,  at: [130, 455], sites: [[loom, glassworks], [teahouse]]}
+  blackreed:       {name: Blackreed,       region: west_arm,  at: [270, 590], sites: [[colliery, kiln], [loom]]}
+  stiltmarket:     {name: Stiltmarket,     region: west_arm,  at: [110, 655], sites: [[loom, glassworks], [kiln, glassworks], [teahouse]]}
+  egret_landing:   {name: Egret Landing,   region: west_arm,  at: [430, 625], sites: [[kiln], [teahouse, forge]]}
+  mangrove_stairs: {name: Mangrove Stairs, region: west_arm,  at: [285, 790], sites: [[teahouse], [glassworks, kiln]]}
+  lotusmere:       {name: Lotusmere,       region: east_fens, at: [980, 290], sites: [[teahouse], [loom, kiln]]}
+  siltbridge:      {name: Siltbridge,      region: east_fens, at: [950, 480], sites: [[loom, glassworks], [colliery, forge]]}
+  drumfield:       {name: Drumfield,       region: east_fens, at: [1085, 610], sites: [[kiln], [loom, teahouse]]}
+
+demand_houses:
+  hill_fair:        {name: Hill Fair,        at: [110, 185],  min_players: 2}
+  harbour_exchange: {name: Harbour Exchange, at: [710, 810],  min_players: 2}
+  deepwater_pier:   {name: Deepwater Pier,   at: [980, 790],  min_players: 2}
+  reedgate_customs: {name: Reedgate Customs, at: [90, 830],   min_players: 3}
+  sunrise_depot:    {name: Sunrise Depot,    at: [1110, 130], min_players: 4}
+
+# eras: which kinds of link the route can carry.
+# long: true  -> laying rail here also uses 1 tea
+# low: true   -> flood ground, no rail may be laid here in the Rail era's high-water round
+routes:
+  - {a: cinderfall,    b: rookscar,         eras: [rail]}
+  - {a: cinderfall,    b: tallow_hill,      eras: [river, rail]}
+  - {a: cinderfall,    b: old_ferry,        eras: [river, rail]}
+  - {a: cinderfall,    b: hill_fair,        eras: [river, rail]}
+  - {a: rookscar,      b: tallow_hill,      eras: [river, rail]}
+  - {a: rookscar,      b: weir_end,         eras: [river, rail]}
+  - {a: rookscar,      b: nine_wells,       eras: [rail], long: true}
+  - {a: nine_wells,    b: weir_end,         eras: [river, rail]}
+  - {a: nine_wells,    b: copperlamp,       eras: [river, rail]}
+  - {a: nine_wells,    b: lotusmere,        eras: [river, rail]}
+  - {a: nine_wells,    b: sunrise_depot,    eras: [rail], long: true}
+  - {a: tallow_hill,   b: forkwater,        eras: [river, rail]}
+  - {a: tallow_hill,   b: old_ferry,        eras: [rail]}
+  - {a: weir_end,      b: forkwater,        eras: [river, rail]}
+  - {a: weir_end,      b: copperlamp,       eras: [river, rail]}
+  - {a: old_ferry,     b: hill_fair,        eras: [river, rail]}
+  - {a: old_ferry,     b: heronsgate,       eras: [river, rail]}
+  - {a: old_ferry,     b: millers_rest,     eras: [river, rail]}
+  - {a: forkwater,     b: millers_rest,     eras: [river, rail]}
+  - {a: forkwater,     b: copperlamp,       eras: [river, rail]}
+  - {a: forkwater,     b: lanternquay,      eras: [river, rail], low: true}
+  - {a: millers_rest,  b: egret_landing,    eras: [river, rail], low: true}
+  - {a: millers_rest,  b: blackreed,        eras: [rail]}
+  - {a: millers_rest,  b: lanternquay,      eras: [rail], long: true}
+  - {a: heronsgate,    b: blackreed,        eras: [river, rail]}
+  - {a: heronsgate,    b: stiltmarket,      eras: [river, rail], low: true}
+  - {a: blackreed,     b: stiltmarket,      eras: [rail]}
+  - {a: blackreed,     b: egret_landing,    eras: [rail]}
+  - {a: blackreed,     b: mangrove_stairs,  eras: [river, rail], low: true}
+  - {a: stiltmarket,   b: reedgate_customs, eras: [river, rail]}
+  - {a: mangrove_stairs, b: reedgate_customs, eras: [river, rail]}
+  - {a: mangrove_stairs, b: saltpan,        eras: [river]}
+  - {a: egret_landing, b: saltpan,          eras: [river, rail], low: true}
+  - {a: egret_landing, b: lanternquay,      eras: [river, rail]}
+  - {a: lanternquay,   b: saltpan,          eras: [river, rail]}
+  - {a: lanternquay,   b: shellhaven,       eras: [river, rail]}
+  - {a: saltpan,       b: harbour_exchange, eras: [river, rail]}
+  - {a: shellhaven,    b: harbour_exchange, eras: [river, rail]}
+  - {a: shellhaven,    b: copperlamp,       eras: [river, rail]}
+  - {a: shellhaven,    b: deepwater_pier,   eras: [river, rail]}
+  - {a: shellhaven,    b: siltbridge,       eras: [river, rail], low: true}
+  - {a: copperlamp,    b: siltbridge,       eras: [river, rail]}
+  - {a: copperlamp,    b: lotusmere,        eras: [rail]}
+  - {a: lotusmere,     b: siltbridge,       eras: [river, rail]}
+  - {a: lotusmere,     b: sunrise_depot,    eras: [river, rail]}
+  - {a: siltbridge,    b: drumfield,        eras: [river, rail]}
+  - {a: lotusmere,     b: drumfield,        eras: [rail], long: true}
+  - {a: drumfield,     b: deepwater_pier,   eras: [river, rail]}

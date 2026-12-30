@@ -1,0 +1,24 @@
+currency: cowries
+start_cash: 20
+start_income: 0
+income_min: -8
+income_max: 30
+flasks_per_era: 1               # personal tea, usable anywhere, lost at era end
+actions_per_turn: 2
+actions_first_round: 1          # River era, round 1 only
+market:
+  # Price of each unit, cheapest first. Buyers take the cheapest unit left.
+  # start: units present at the beginning (the dearest ones). empty: price once sold out.
+  fuel: {prices: [2, 2, 2, 3, 3, 3, 4, 4, 4, 6, 6, 6], start: 10, empty: 8, refill_per_round: 1}
+  ore:  {prices: [3, 3, 3, 4, 4, 5, 5, 6, 7],          start: 7,  empty: 9, refill_per_round: 1}
+  porterage: 2                  # extra per unit when the site has no route to an open demand house
+opponent_tea_fee: 2             # paid to the owner per tea taken from someone else's teahouse
+links:
+  tokens_per_player: 12
+  river: {cost: 3, per_action: 1, per_action_high_water: 2}
+  rail:  {cost: [6, 9], fuel: 1, tea_if_long: 1}     # first and second rail of the same action
+high_water_round: 4             # in each era; set to 0 to play without the floods
+loans: {max_notes: 3, cash_per_note: 12, income_per_note: -1, closed_last_rail_rounds: 3}
+upgrade: {max_tiles: 2, ore_per_tile: 1}
+own_buildings_per_town: {river: 1, rail: 2}
+unpaid_interest_points: -2      # per cowrie you cannot pay when income is negative

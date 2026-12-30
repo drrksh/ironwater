@@ -1,0 +1,16 @@
+stalls_per_house: 2
+# Cash paid by a stall for its 1st, 2nd, 3rd sale. After that the stall is full.
+stall_pays: [4, 2, 0]
+# Demand tokens shuffled onto the open stalls at the start of each era. Token count = open houses x 2.
+tokens:
+  2: {cloth: 2, pottery: 1, glass: 1, any: 1, shut: 1}
+  3: {cloth: 2, pottery: 2, glass: 2, any: 1, shut: 1}
+  4: {cloth: 3, pottery: 2, glass: 2, any: 2, shut: 1}
+# One bonus per open house, drawn at random each era. The first sale to that house takes it.
+bonuses:
+  purse:    {name: Full purse,      cash: 8}
+  patron:   {name: Patron,          points: 4}
+  contract: {name: Contract,        income: 2}
+  caddy:    {name: Tea caddy,       flasks: 2}
+  workshop: {name: Workshop visit,  free_upgrades: 1}
+house_link_value: 2
