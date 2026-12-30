@@ -13,7 +13,7 @@ from engine import core, data, DATA_ID
 from model import Net, adjacency, routes
 
 ap = argparse.ArgumentParser(); ap.add_argument("--work", default="master_work"); ap.add_argument("--gens", type=int, default=6); ap.add_argument("--games", type=int, default=400); ap.add_argument("--iters", type=int, default=60)
-ap.add_argument("--first", type=int, default=12000, help="Planner games in generation 0"); ap.add_argument("--threads", type=int, default=2); ap.add_argument("--epochs", type=int, default=6); ap.add_argument("--hours", type=float, default=100); ap.add_argument("--keep", type=int, default=8, help="how many generations of data to train on")
+ap.add_argument("--first", type=int, default=4500, help="Planner games in generation 0. About 0.25 GB of memory per 1,000"); ap.add_argument("--threads", type=int, default=2); ap.add_argument("--epochs", type=int, default=6); ap.add_argument("--hours", type=float, default=100); ap.add_argument("--keep", type=int, default=8, help="how many generations of data to train on")
 o = ap.parse_args(); W = Path(o.work); W.mkdir(exist_ok=True); began = time.time(); dev = "cuda" if torch.cuda.is_available() else "cpu"
 w = yaml.safe_load((ROOT / "bots/weights_tuned.yaml").read_text())["values"]; ck = W / "state.pt"; net = Net(*routes()).to(dev); gen = 0
 if ck.exists():
