@@ -16,8 +16,8 @@ forge:
   name: Forge
   makes: ore
   tiers:
-    - {tier: 1, count: 1, cost: 7,  fuel: 1, ore: 0, stock: 3, points: 2, income: 3, link_value: 1, river_only: true}
-    - {tier: 2, count: 2, cost: 10, fuel: 1, ore: 0, stock: 4, points: 4, income: 3, link_value: 1}
+    - {tier: 1, count: 1, cost: 7,  fuel: 1, ore: 0, stock: 3, points: 2, income: 2, link_value: 1, river_only: true}
+    - {tier: 2, count: 2, cost: 10, fuel: 1, ore: 0, stock: 4, points: 4, income: 2, link_value: 1}
     - {tier: 3, count: 1, cost: 14, fuel: 2, ore: 0, stock: 6, points: 8, income: 4, link_value: 1}
 teahouse:
   name: Teahouse
@@ -45,5 +45,5 @@ glassworks:
   sells: glass
   tiers:
     - {tier: 1, count: 2, cost: 8,  fuel: 0, ore: 1, tea: 1, points: 3, income: 4, link_value: 1, river_only: true}
-    - {tier: 2, count: 2, cost: 13, fuel: 1, ore: 1, tea: 1, points: 6, income: 5, link_value: 1}
-    - {tier: 3, count: 2, cost: 17, fuel: 2, ore: 1, tea: 1, points: 10, income: 6, link_value: 2}
+    - {tier: 2, count: 2, cost: 12, fuel: 1, ore: 1, tea: 1, points: 7, income: 5, link_value: 2}
+    - {tier: 3, count: 2, cost: 16, fuel: 1, ore: 1, tea: 1, points: 12, income: 6, link_value: 2}

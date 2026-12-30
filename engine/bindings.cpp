@@ -9,6 +9,7 @@
 #include "ironwater.hpp"
 #if __has_include("../bots/bots.hpp")
 #include "../bots/bots.hpp"
+#include "../bots/master.hpp"
 #define IW_BOTS 1
 #endif
 namespace py = pybind11;
@@ -101,6 +102,6 @@ PYBIND11_MODULE(_ironwater, m) {
     m.def("stress", &stress, py::arg("data"), py::arg("players"), py::arg("games"), py::arg("seed") = 1, py::arg("checks") = true);
     m.attr("STATE_BYTES") = sizeof(State);
 #ifdef IW_BOTS
-    bind_bots<Obs, Game>(m);
+    bind_bots<Obs, Game>(m); bind_master<Obs, Game>(m);
 #endif
 }

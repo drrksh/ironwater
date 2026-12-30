@@ -1,5 +1,5 @@
 currency: cowries
-start_cash: 22
+start_cash: 26
 start_income: 0
 income_min: -8
 income_max: 30
@@ -19,7 +19,7 @@ links:
   river: {cost: 3, per_action: 1, per_action_high_water: 2}
   rail:  {cost: [6, 9], fuel: 1, tea_if_long: 1}     # first and second rail of the same action
 high_water_round: 4             # in each era; set to 0 to play without the floods
-loans: {max_notes: 3, cash_per_note: 12, income_per_note: -1, closed_last_rail_rounds: 3}
+loans: {max_notes: 2, cash_per_note: 10, income_per_note: -1, closed_last_rail_rounds: 4}
 upgrade: {max_tiles: 2, ore_per_tile: 1}
 own_buildings_per_town: {river: 1, rail: 2}
-unpaid_interest_points: -2      # per cowrie you cannot pay when income is negative
+unpaid_interest_points: -1      # per cowrie you cannot pay when income is negative

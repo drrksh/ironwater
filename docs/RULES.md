@@ -37,7 +37,7 @@ Your **network** is every town where you own a building, plus every place at eit
 
 2. Fill the fuel and ore markets to their starting levels (see "Fuel and ore").
 3. Shuffle the demand tokens and put one on each stall of the open demand houses. Give each open house one random bonus. All of these are public.
-4. Each player takes 22 cowries, income 0, 1 tea flask, 12 link tokens and a full set of building tiles.
+4. Each player takes 26 cowries, income 0, 1 tea flask, 12 link tokens and a full set of building tiles.
 5. Shuffle the deck. Without looking, put cards aside until exactly the number in the table is left. Nobody gets to look at the cards put aside.
 6. Deal 6 cards to each player and choose a random turn order.
 
@@ -52,7 +52,7 @@ When your actions are done, draw back up to 6 cards. Once the deck is empty you 
 When all players have had a turn:
 
 1. Work out the new turn order. The player who spent the least this round goes first next round, and the one who spent the most goes last. Players who spent the same keep their current order. Money paid to another player for tea counts as spent.
-2. Everyone collects their income in cowries. If your income is negative you pay instead. For each cowrie you cannot pay you lose 2 points, and points can go below zero. Skip this step in the final round of the game.
+2. Everyone collects their income in cowries. If your income is negative you pay instead. For each cowrie you cannot pay you lose 1 point, and points can go below zero. Skip this step in the final round of the game.
 
 ## The seven actions
 
@@ -96,7 +96,7 @@ You can also ship stock. Choose one of your collieries or forges that is connect
 
 ### Borrow
 
-Take 1 to 3 notes. Each note gives you 12 cowries now and lowers your income by 1 for the rest of the game. Notes cannot be paid back. You cannot borrow below an income of -8. The bank closes for the last 3 rounds of the Rail era.
+Take 1 or 2 notes. Each note gives you 10 cowries now and lowers your income by 1 for the rest of the game. Notes cannot be paid back. You cannot borrow below an income of -8. The bank closes for the last 4 rounds of the Rail era.
 
 ### Scout
 
@@ -179,8 +179,8 @@ Holds ore.
 
 | Tier | Tiles | Cost | Fuel | Ore | Stock | Points | Income | Link value | Eras |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | 7 | 1 | 0 | 3 | 2 | +3 | 1 | River only |
-| 2 | 2 | 10 | 1 | 0 | 4 | 4 | +3 | 1 | Both |
+| 1 | 1 | 7 | 1 | 0 | 3 | 2 | +2 | 1 | River only |
+| 2 | 2 | 10 | 1 | 0 | 4 | 4 | +2 | 1 | Both |
 | 3 | 1 | 14 | 2 | 0 | 6 | 8 | +4 | 1 | Both |
 
 ### Teahouse
@@ -220,8 +220,8 @@ Sells glass.
 | Tier | Tiles | Cost | Fuel | Ore | Tea to sell | Points | Income | Link value | Eras |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 8 | 0 | 1 | 1 | 3 | +4 | 1 | River only |
-| 2 | 2 | 13 | 1 | 1 | 1 | 6 | +5 | 1 | Both |
-| 3 | 2 | 17 | 2 | 1 | 1 | 10 | +6 | 2 | Both |
+| 2 | 2 | 12 | 1 | 1 | 1 | 7 | +5 | 2 | Both |
+| 3 | 2 | 16 | 1 | 1 | 1 | 12 | +6 | 2 | Both |
 
 ## Demand houses
 
@@ -255,7 +255,7 @@ Each house also gets one of these bonuses per era, for whoever sells there first
 
 ### A first turn
 
-Asha has 22 cowries. She plays the Old Ferry card and builds a tier 1 loom for 10, which leaves her with 12. Next round she lays a boat link from Old Ferry to Hill Fair for 3, leaving 9, and then uses Sell. Hill Fair has a cloth stall, and she uses her tea flask. The stall pays 4 for its first sale, so she has 13. The loom is established and her income goes up by 3. She was first to sell at Hill Fair, so she also takes its bonus.
+Asha has 26 cowries. She plays the Old Ferry card and builds a tier 1 loom for 10, which leaves her with 16. Next round she lays a boat link from Old Ferry to Hill Fair for 3, leaving 13, and then uses Sell. Hill Fair has a cloth stall, and she uses her tea flask. The stall pays 4 for its first sale, so she has 17. The loom is established and her income goes up by 3. She was first to sell at Hill Fair, so she also takes its bonus.
 
 ### Using a rival's coal
 

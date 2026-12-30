@@ -48,7 +48,7 @@ When your actions are done, draw back up to {cards.hand_size} cards. Once the de
 When all players have had a turn:
 
 1. Work out the new turn order. The player who spent the least this round goes first next round, and the one who spent the most goes last. Players who spent the same keep their current order. Money paid to another player for tea counts as spent.
-2. Everyone collects their income in cowries. If your income is negative you pay instead. For each cowrie you cannot pay you lose {abs:economy.unpaid_interest_points} points, and points can go below zero. Skip this step in the final round of the game.
+2. Everyone collects their income in cowries. If your income is negative you pay instead. For each cowrie you cannot pay you lose {abs:economy.unpaid_interest_points} point, and points can go below zero. Skip this step in the final round of the game.
 
 ## The seven actions
 
@@ -92,7 +92,7 @@ You can also ship stock. Choose one of your collieries or forges that is connect
 
 ### Borrow
 
-Take 1 to {economy.loans.max_notes} notes. Each note gives you {economy.loans.cash_per_note} cowries now and lowers your income by {abs:economy.loans.income_per_note} for the rest of the game. Notes cannot be paid back. You cannot borrow below an income of {economy.income_min}. The bank closes for the last {economy.loans.closed_last_rail_rounds} rounds of the Rail era.
+Take 1 or {economy.loans.max_notes} notes. Each note gives you {economy.loans.cash_per_note} cowries now and lowers your income by {abs:economy.loans.income_per_note} for the rest of the game. Notes cannot be paid back. You cannot borrow below an income of {economy.income_min}. The bank closes for the last {economy.loans.closed_last_rail_rounds} rounds of the Rail era.
 
 ### Scout
 
@@ -181,7 +181,7 @@ Each house also gets one of these bonuses per era, for whoever sells there first
 
 ### A first turn
 
-Asha has 22 cowries. She plays the Old Ferry card and builds a tier 1 loom for 10, which leaves her with 12. Next round she lays a boat link from Old Ferry to Hill Fair for 3, leaving 9, and then uses Sell. Hill Fair has a cloth stall, and she uses her tea flask. The stall pays 4 for its first sale, so she has 13. The loom is established and her income goes up by 3. She was first to sell at Hill Fair, so she also takes its bonus.
+Asha has 26 cowries. She plays the Old Ferry card and builds a tier 1 loom for 10, which leaves her with 16. Next round she lays a boat link from Old Ferry to Hill Fair for 3, leaving 13, and then uses Sell. Hill Fair has a cloth stall, and she uses her tea flask. The stall pays 4 for its first sale, so she has 17. The loom is established and her income goes up by 3. She was first to sell at Hill Fair, so she also takes its bonus.
 
 ### Using a rival's coal
 

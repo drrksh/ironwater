@@ -8,7 +8,7 @@ RK = card("rookscar")
 def test_setup(n, cards):
     g = Game(n, 3); v = g.full_view()
     assert v["deck"] + sum(s["cards"] for s in v["seats"]) == cards and all(s["cards"] == 6 for s in v["seats"])
-    assert all((s["cash"], s["income"], s["flasks"], s["tokens"]) == (22, 0, 1, 12) for s in v["seats"])
+    assert all((s["cash"], s["income"], s["flasks"], s["tokens"]) == (ECO["start_cash"], 0, 1, 12) for s in v["seats"])
     assert [m["units"] for m in v["market"]] == [10, 7] and v["actions_left"] == 1
     houses = {2: 3, 3: 4, 4: 5}[n]
     assert sum(b >= 0 for b in v["bonuses"]) == houses and len({b for b in v["bonuses"] if b >= 0}) == houses
@@ -180,12 +180,14 @@ def test_workshop_bonus_is_optional():
         t.do(STOP) if stop else t.do(FREEUP, IND["kiln"]); assert t.me()["tiles"][IND["kiln"]] == ((1, 2, 1) if stop else (0, 2, 1)) and t.v["phase"] == "main"
 
 # ---- borrow, scout, pass
+L = ECO["loans"]
 def test_borrow():
-    t = T(cash=0).do(BORROW, 3, 0, RK); assert t.me()["cash"] == 36 and t.me()["income"] == -3
-    t.g._set_player(0, 0, -7, [RK] * 6); assert t.options(BORROW) == [(1, 0)]
-    t.g._set_player(0, 0, -8, [RK] * 6); assert t.options(BORROW) == []
+    k = L["max_notes"]; t = T(cash=0).do(BORROW, k, 0, RK); assert t.me()["cash"] == k * L["cash_per_note"] and t.me()["income"] == k * L["income_per_note"]
+    t.g._set_player(0, 0, ECO["income_min"] + 1, [RK] * 6); assert t.options(BORROW) == [(1, 0)]
+    t.g._set_player(0, 0, ECO["income_min"], [RK] * 6); assert t.options(BORROW) == []
 def test_bank_closes():
-    assert T(era="rail", rnd=6).options(BORROW) and not T(era="rail", rnd=7).options(BORROW) and T(era="river", rnd=9).options(BORROW)
+    last = 9 - L["closed_last_rail_rounds"]                 # 9 rounds with 2 players
+    assert T(era="rail", rnd=last).options(BORROW) and not T(era="rail", rnd=last + 1).options(BORROW) and T(era="river", rnd=9).options(BORROW)
 def test_scout():
     t = T(hand=("rookscar", "loom", "loom", "kiln", "forge", "forge")).do(SCOUT, card("loom"), 1, RK); h = t.g.hand(0)
     assert sorted(h) == sorted([card("loom"), card("kiln"), card("forge"), card("forge"), WILD_IND]) and "scout" not in t.kinds()
@@ -206,7 +208,7 @@ def test_turn_order_lowest_spender_first_ties_keep_order():
     assert finish_round(t).v["order"] == [1, 3, 0, 2]
 def test_income_and_unpaid_interest():
     t = T(); t.g._set_player(0, 1, -4, [RK] * 6); t.g._set_player(1, 10, 5, [RK] * 6); finish_round(t)
-    assert (t.me(0)["cash"], t.me(0)["points"]) == (0, -6) and t.me(1)["cash"] == 15
+    assert (t.me(0)["cash"], t.me(0)["points"]) == (0, 3 * ECO["unpaid_interest_points"]) and t.me(1)["cash"] == 15
 def test_opening_round_has_one_action():
     g = Game(2, 5); a = next(x for x in g.legal_actions() if x & 255 == PASS); g.apply(a); assert g.full_view()["phase"] == "end"
     g.apply(act(END)); assert g.full_view()["seats"][g.full_view()["order"][0]]["cards"] == 6

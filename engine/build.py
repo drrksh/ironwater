@@ -11,7 +11,7 @@ SRC = [HERE / "bindings.cpp", HERE / "ironwater.hpp", *sorted((ROOT / "bots").gl
 
 def stamp():
     h = hashlib.sha256(sys.version.encode())
-    for f in SRC: h.update(f.read_bytes())
+    for f in [*SRC, HERE / "build.py"]: h.update(f.read_bytes())
     return h.hexdigest()
 
 def compiler(force_zig):
@@ -28,7 +28,7 @@ def build(force=False, zig=False, quiet=False):
     if not force and OUT.exists() and mark.exists() and mark.read_text() == now: return OUT
     import pybind11
     cc = compiler(zig); inc = [pybind11.get_include(), sysconfig.get_paths()["include"], sysconfig.get_paths()["platinclude"]]
-    cmd = [*cc, "-std=c++20", "-O3", "-DNDEBUG", "-fvisibility=hidden", "-shared", *(f"-I{i}" for i in dict.fromkeys(inc)), str(HERE / "bindings.cpp"), "-o", str(OUT)]
+    cmd = [*cc, "-std=c++20", "-O3", "-ffast-math", "-DNDEBUG", "-fvisibility=hidden", "-shared", *(f"-I{i}" for i in dict.fromkeys(inc)), str(HERE / "bindings.cpp"), "-o", str(OUT)]
     if os.name == "nt":
         libdir = Path(sys.base_prefix) / "libs"; cmd += ["-static-libgcc", "-static-libstdc++"] if "ziglang" not in cc else []
         cmd += [f"-L{libdir}", f"-lpython{sys.version_info.major}{sys.version_info.minor}"]

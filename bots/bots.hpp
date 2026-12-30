@@ -139,8 +139,12 @@ struct Bot {
                 for (int i = 0; i < l.n; i++) {
                     if (l.v[i].t == A_SHIP && i + 1 < l.n && l.v[i + 1].t == A_SHIP && l.v[i + 1].a == l.v[i].a && l.v[i].b > 1) continue;   // ship one or all
                     Move x; x.s = m.s; e.apply(x.s, l.v[i]);
-                    if (m.s.phase != P_SOURCE) sources(x.s, p, w);
-                    float v = eval(x.s, p, w); if (v > bv) { bv = v; best = i; }
+                    float owed = 0;
+                    if (m.s.phase != P_SOURCE && x.s.phase == P_SOURCE) {
+                        if (w[W_RIVAL] > 0) sources(x.s, p, w);
+                        else for (int q = 0; q < 2; q++) owed += w[W_CASH] * e.min_cost(x.s, q, x.s.need[q], x.s.need_comp);   // quick estimate, for rollouts
+                    }
+                    float v = eval(x.s, p, w) - owed; if (v > bv) { bv = v; best = i; }
                 }
             }
             m.push(l.v[best]); e.apply(m.s, l.v[best]);
@@ -148,7 +152,7 @@ struct Bot {
         depth--;
     }
     void sources(State& s, int p, const Weights& w) const {         // fuel, ore and tea only
-        Actions l;  // small in practice
+        static thread_local Actions l;
         while (s.phase == P_SOURCE) {
             e.legal(s, l); int best = 0; float bv = -1e9;
             if (l.n > 1) for (int i = 0; i < l.n; i++) { State x = s; e.apply(x, l.v[i]); float v = eval(x, p, w); if (v > bv) { bv = v; best = i; } }
@@ -211,7 +215,10 @@ struct Bot {
     struct Node { std::vector<Child> ch; int n = 0; bool ready = false; std::vector<Move> keep; };
     static uint32_t key(const Move& m) { uint32_t h = 2166136261u; for (int i = 0; i < m.len; i++) { auto a = m.a[i]; if (a.t != A_SCOUT) a.c = 0; h = (h ^ a.code()) * 16777619u; h ^= h >> 13; } return h; }
     struct Result { Move best; int iters = 0; std::vector<std::pair<Move, std::pair<int, float>>> top; };
-    using Leaf = std::function<void(const State&, float*)>;         // optional learned value, used by Master
+    struct Leaf {                                                   // learned value and policy, used by Master
+        std::function<void(const State&, float*)> value;            // predicted final points for every player
+        std::function<void(const State&, int, const std::vector<Move>&, float*)> prior;   // one number per move, added to value / temp
+    };
 
     Result expert(const State& obs, int me, const Weights& w, const Cfg& cfg, int ms, int max_iters, int threads, uint64_t seed, const Leaf* leaf = nullptr) const {
         Result res; std::vector<Move> root; moves(obs, w, root);
@@ -232,9 +239,10 @@ struct Bot {
                     // My own remaining turn does not depend on hidden cards, so its moves are listed once.
                     if (!(own && nd.ready)) {
                         moves(s, w, ms_); std::sort(ms_.begin(), ms_.end(), [](auto& a, auto& b) { return a.v > b.v; });
-                        int lim = std::min<int>(ms_.size(), own ? cfg.width * 2 : cfg.width); float top = ms_[0].v;
+                        int lim = std::min<int>(ms_.size(), own ? cfg.width * 2 : cfg.width); float top = ms_[0].v; static thread_local std::vector<float> bias; bias.assign(ms_.size(), 0);
+                        if (leaf && leaf->prior && ms_.size() > 1) { ms_.resize(lim); leaf->prior(s, p, ms_, bias.data()); }
                         for (int i = 0; i < lim; i++) {
-                            uint32_t k = key(ms_[i]); float pr = std::exp((ms_[i].v - top) / cfg.temp); int f = -1;
+                            uint32_t k = key(ms_[i]); float pr = std::exp((ms_[i].v - top) / cfg.temp + bias[i]); int f = -1;
                             for (size_t j = 0; j < nd.ch.size(); j++) if (nd.ch[j].key == k) { f = j; break; }
                             if (f < 0) { f = nd.ch.size(); nd.ch.push_back({k, pr}); if (own) nd.keep.push_back(ms_[i]); } else if (!own) nd.ch[f].prior = pr;
                             avail.push_back(f);
@@ -273,11 +281,12 @@ struct Bot {
     }
     void rollout(State& s, const Weights& w, const Cfg& cfg, Rng& r, float* u, const Leaf* leaf) const {
         // play on quickly until the start of a round, then trust the evaluation
-        int stop = s.era * 100 + s.round + cfg.roll_rounds;
-        while (!s.over() && s.era * 100 + s.round < stop && cfg.roll_rounds > 0) { Move m = greedy(s, w, r, cfg.roll_noise); s = m.s; if (s.phase == P_END) e.apply(s, {A_END}); }
+        // (without looking at rivals' prospects, which makes it several times cheaper)
+        Weights wr = w; wr[W_RIVAL] = 0; int stop = s.round + (s.era == RAIL ? d.rounds[s.n] : 0) + cfg.roll_rounds;
+        while (!s.over() && s.round + (s.era == RAIL ? d.rounds[s.n] : 0) < stop) { Move m = greedy(s, wr, r, cfg.roll_noise); s = m.s; if (s.phase == P_END) e.apply(s, {A_END}); }
         float v[MAXP];
         if (s.over()) for (int i = 0; i < s.n; i++) v[i] = s.p[i].points + .01f * s.p[i].income;
-        else if (leaf) (*leaf)(s, v);
+        else if (leaf) leaf->value(s, v);
         else { Shared h = share(s); for (int i = 0; i < s.n; i++) v[i] = eval1(s, h, i, w); }
         for (int i = 0; i < s.n; i++) { float o = -1e9; for (int j = 0; j < s.n; j++) if (j != i) o = std::max(o, v[j]);
             u[i] = 1 / (1 + std::exp(-((1 - cfg.margin) * (v[i] - 90) + cfg.margin * 1.5f * (v[i] - o)) / cfg.scale)); }
@@ -325,6 +334,7 @@ inline GameLog play_game(const Data& d, const std::vector<Seat>& who, uint64_t s
 // ---------------------------------------------------------------- Python side
 namespace iw_py {
 namespace py = pybind11; using namespace iw;
+std::shared_ptr<Bot::Leaf> brain_leaf(const py::object& b, bool policy);     // in master.hpp
 inline Weights weights(const std::vector<float>& v) { if (v.size() != NW) throw std::runtime_error("wrong number of weights"); Weights w; std::copy(v.begin(), v.end(), w.begin()); return w; }
 inline Seat seat(const py::dict& c) {
     Seat s; std::string k = c["kind"].cast<std::string>(); s.kind = k == "random" ? K_RANDOM : k == "greedy" ? K_GREEDY : k == "planner" ? K_PLANNER : K_EXPERT;
@@ -335,6 +345,7 @@ inline Seat seat(const py::dict& c) {
 #define F(n, T) if (c.contains(#n)) s.cfg.n = c[#n].cast<T>();
     F(c, float) F(temp, float) F(roll_noise, float) F(scale, float) F(margin, float) F(roll_rounds, int) F(width, int)
 #undef F
+    if (c.contains("brain")) s.leaf = brain_leaf(c["brain"], c.contains("policy") ? c["policy"].cast<bool>() : true);
     return s;
 }
 inline std::vector<uint32_t> codes(const Bot::Move& m) { std::vector<uint32_t> v; for (int i = 0; i < m.len; i++) v.push_back(m.a[i].code()); return v; }
