@@ -14,27 +14,28 @@ def site(i): return TOWN[N.towns.index(N.sites[i][0])]
 def describe(view, codes, tense="past"):
     """view is the position before the first code. Returns one sentence for the whole action."""
     out, me = [], view["current"]; P = tense == "past"; b = view["buildings"]; tiles = [list(t) for t in view["seats"][me]["tiles"]]
-    top = lambda i: next((t + 1 for t, c in enumerate(tiles[i]) if c), 0); src = {"market": 0, "flask": 0}; own = {}; ships = {}
+    top = lambda i: next((t + 1 for t, c in enumerate(tiles[i]) if c), 0); bought, flasks, queue, own, ships = {}, 0, [], {}, {}; tile = lambda i, k: list(D["industries"].values())[i]["tiers"][k - 1]
     for x in codes:
         t, a, bb, c = parts(x)
-        if t == BUILD: out.append(f'{"built" if P else "build"} a tier {top(bb)} {IND[bb]} at {site(a)}')
-        elif t == LINK: r = ROUTES[a]; out.append(f'{"laid" if P else "lay"} {"rail" if view["era"] == "rail" else "a boat link"} from {place(r[0])} to {place(r[1])}')
+        if t == BUILD: k = top(bb); queue = ["fuel"] * tile(bb, k)["fuel"] + ["ore"] * tile(bb, k)["ore"]; out.append(f'{"built" if P else "build"} a tier {k} {IND[bb]} at {site(a)}')
+        elif t == LINK: r = ROUTES[a]; queue = ["fuel", "tea"] if view["era"] == "rail" else []; out.append(f'{"laid" if P else "lay"} {"rail" if view["era"] == "rail" else "a boat link"} from {place(r[0])} to {place(r[1])}')
         elif t in (UPGRADE, FREEUP):
-            k = top(a); out.append(f'{"cleared" if P else "clear"} a tier {k} {IND[a]} tile')
+            k = top(a); queue = ["ore"]; out.append(f'{"cleared" if P else "clear"} a tier {k} {IND[a]} tile')
             if k: tiles[a][k - 1] -= 1
         elif t == BORROW: out.append(f'{"borrowed" if P else "borrow"} {a * D["economy"]["loans"]["cash_per_note"]} cowries')
         elif t == SCOUT: out.append(f'{"scouted" if P else "scout"} for a wild {"industry" if bb else "town"} card')
         elif t == PASS: out.append("passed" if P else "pass")
-        elif t == SALE: q = b[a]; out.append(f'{"sold" if P else "sell"} {MAKES[q["ind"]]} from {site(a)} to {HOUSE[bb >> 1]}')
+        elif t == SALE: q = b[a]; queue = ["tea"] * 2; out.append(f'{"sold" if P else "sell"} {MAKES[q["ind"]]} from {site(a)} to {HOUSE[bb >> 1]}')
         elif t == SHIP: ships[a] = ships.get(a, 0) + bb
         elif t == SOURCE:
-            if a == MARKET: src["market"] += 1
-            elif a == FLASK: src["flask"] += 1
+            res = queue.pop(0) if queue else "goods"
+            if a == MARKET: bought[res] = bought.get(res, 0) + 1
+            elif a == FLASK: flasks += 1
             else: own[a] = own.get(a, 0) + 1
     for a, k in ships.items(): out.append(f'{"shipped" if P else "ship"} {k} {MAKES[b[a]["ind"]]} from {site(a)}')
     s = ", ".join(out[:-1]) + (" and " if len(out) > 1 else "") + out[-1] if out else ("finished the action" if P else "finish the action")
     rival = [a for a in own if b[a] and b[a]["owner"] != me]
-    bits = [f'{MAKES[b[a]["ind"]]} from a rival at {site(a)}' for a in rival] + ([f'{src["market"]} from the market'] if src["market"] else []) + (["a tea flask"] if src["flask"] else [])
+    bits = [f'{MAKES[b[a]["ind"]]} from a rival at {site(a)}' for a in rival] + [f"{n} {k} from the market" for k, n in bought.items()] + (["a tea flask"] if flasks else [])
     return s + (f' (using {", ".join(bits)})' if bits else "")
 
 GOOD = {"points": "it scores points at once", "buildings": "it establishes a building that will score", "links": "its links score more", "income": "it raises income",

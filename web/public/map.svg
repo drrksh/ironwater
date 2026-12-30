@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1010" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="1010" fill="#12161a"/>
+<line x1="330" y1="120" x2="560" y2="90" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<line x1="330" y1="120" x2="480" y2="235" stroke="#56616b" stroke-width="6"/>
+<line x1="330" y1="120" x2="275" y2="320" stroke="#56616b" stroke-width="6"/>
+<line x1="330" y1="120" x2="110" y2="185" stroke="#56616b" stroke-width="6"/>
+<line x1="560" y1="90" x2="480" y2="235" stroke="#56616b" stroke-width="6"/>
+<line x1="560" y1="90" x2="700" y2="265" stroke="#56616b" stroke-width="6"/>
+<line x1="560" y1="90" x2="800" y2="140" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<rect x="661.0" y="105.0" width="38" height="20" rx="10" fill="#12161a" stroke="#e3b75f"/><text x="680.0" y="119.5" font-size="13" text-anchor="middle" fill="#e3b75f">+tea</text>
+<line x1="800" y1="140" x2="700" y2="265" stroke="#56616b" stroke-width="6"/>
+<line x1="800" y1="140" x2="790" y2="410" stroke="#56616b" stroke-width="6"/>
+<line x1="800" y1="140" x2="980" y2="290" stroke="#56616b" stroke-width="6"/>
+<line x1="800" y1="140" x2="1110" y2="130" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<rect x="936.0" y="125.0" width="38" height="20" rx="10" fill="#12161a" stroke="#e3b75f"/><text x="955.0" y="139.5" font-size="13" text-anchor="middle" fill="#e3b75f">+tea</text>
+<line x1="480" y1="235" x2="560" y2="390" stroke="#56616b" stroke-width="6"/>
+<line x1="480" y1="235" x2="275" y2="320" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<line x1="700" y1="265" x2="560" y2="390" stroke="#56616b" stroke-width="6"/>
+<line x1="700" y1="265" x2="790" y2="410" stroke="#56616b" stroke-width="6"/>
+<line x1="275" y1="320" x2="110" y2="185" stroke="#56616b" stroke-width="6"/>
+<line x1="275" y1="320" x2="130" y2="455" stroke="#56616b" stroke-width="6"/>
+<line x1="275" y1="320" x2="410" y2="470" stroke="#56616b" stroke-width="6"/>
+<line x1="560" y1="390" x2="410" y2="470" stroke="#56616b" stroke-width="6"/>
+<line x1="560" y1="390" x2="790" y2="410" stroke="#56616b" stroke-width="6"/>
+<line x1="560" y1="390" x2="625" y2="590" stroke="#56616b" stroke-width="6"/>
+<rect x="573.5" y="480.0" width="38" height="20" rx="10" fill="#12161a" stroke="#6fc0e8"/><text x="592.5" y="494.5" font-size="13" text-anchor="middle" fill="#6fc0e8">low</text>
+<line x1="410" y1="470" x2="430" y2="625" stroke="#56616b" stroke-width="6"/>
+<rect x="401.0" y="537.5" width="38" height="20" rx="10" fill="#12161a" stroke="#6fc0e8"/><text x="420.0" y="552.0" font-size="13" text-anchor="middle" fill="#6fc0e8">low</text>
+<line x1="410" y1="470" x2="270" y2="590" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<line x1="410" y1="470" x2="625" y2="590" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<rect x="498.5" y="520.0" width="38" height="20" rx="10" fill="#12161a" stroke="#e3b75f"/><text x="517.5" y="534.5" font-size="13" text-anchor="middle" fill="#e3b75f">+tea</text>
+<line x1="130" y1="455" x2="270" y2="590" stroke="#56616b" stroke-width="6"/>
+<line x1="130" y1="455" x2="110" y2="655" stroke="#56616b" stroke-width="6"/>
+<rect x="101.0" y="545.0" width="38" height="20" rx="10" fill="#12161a" stroke="#6fc0e8"/><text x="120.0" y="559.5" font-size="13" text-anchor="middle" fill="#6fc0e8">low</text>
+<line x1="270" y1="590" x2="110" y2="655" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<line x1="270" y1="590" x2="430" y2="625" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<line x1="270" y1="590" x2="285" y2="790" stroke="#56616b" stroke-width="6"/>
+<rect x="258.5" y="680.0" width="38" height="20" rx="10" fill="#12161a" stroke="#6fc0e8"/><text x="277.5" y="694.5" font-size="13" text-anchor="middle" fill="#6fc0e8">low</text>
+<line x1="110" y1="655" x2="90" y2="830" stroke="#56616b" stroke-width="6"/>
+<line x1="285" y1="790" x2="90" y2="830" stroke="#56616b" stroke-width="6"/>
+<line x1="285" y1="790" x2="520" y2="755" stroke="#4f9fd8" stroke-width="5"/>
+<line x1="430" y1="625" x2="520" y2="755" stroke="#56616b" stroke-width="6"/>
+<rect x="456.0" y="680.0" width="38" height="20" rx="10" fill="#12161a" stroke="#6fc0e8"/><text x="475.0" y="694.5" font-size="13" text-anchor="middle" fill="#6fc0e8">low</text>
+<line x1="430" y1="625" x2="625" y2="590" stroke="#56616b" stroke-width="6"/>
+<line x1="625" y1="590" x2="520" y2="755" stroke="#56616b" stroke-width="6"/>
+<line x1="625" y1="590" x2="830" y2="635" stroke="#56616b" stroke-width="6"/>
+<line x1="520" y1="755" x2="710" y2="810" stroke="#56616b" stroke-width="6"/>
+<line x1="830" y1="635" x2="710" y2="810" stroke="#56616b" stroke-width="6"/>
+<line x1="830" y1="635" x2="790" y2="410" stroke="#56616b" stroke-width="6"/>
+<line x1="830" y1="635" x2="980" y2="790" stroke="#56616b" stroke-width="6"/>
+<line x1="830" y1="635" x2="950" y2="480" stroke="#56616b" stroke-width="6"/>
+<rect x="871.0" y="547.5" width="38" height="20" rx="10" fill="#12161a" stroke="#6fc0e8"/><text x="890.0" y="562.0" font-size="13" text-anchor="middle" fill="#6fc0e8">low</text>
+<line x1="790" y1="410" x2="950" y2="480" stroke="#56616b" stroke-width="6"/>
+<line x1="790" y1="410" x2="980" y2="290" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<line x1="980" y1="290" x2="950" y2="480" stroke="#56616b" stroke-width="6"/>
+<line x1="980" y1="290" x2="1110" y2="130" stroke="#56616b" stroke-width="6"/>
+<line x1="950" y1="480" x2="1085" y2="610" stroke="#56616b" stroke-width="6"/>
+<line x1="980" y1="290" x2="1085" y2="610" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<rect x="1013.5" y="440.0" width="38" height="20" rx="10" fill="#12161a" stroke="#e3b75f"/><text x="1032.5" y="454.5" font-size="13" text-anchor="middle" fill="#e3b75f">+tea</text>
+<line x1="1085" y1="610" x2="980" y2="790" stroke="#56616b" stroke-width="6"/>
+<rect x="262.0" y="86" width="136" height="68" rx="9" fill="#1d242a" stroke="#c9a26b" stroke-width="2"/>
+<text x="330" y="105" font-size="16" font-weight="bold" text-anchor="middle" fill="#c9a26b">Cinderfall</text>
+<rect x="269.0" y="114" width="38" height="32" rx="5" fill="#2b343b"/><text x="288.0" y="136" font-size="16" text-anchor="middle" fill="#e8ecef">C</text>
+<rect x="311.0" y="114" width="38" height="32" rx="5" fill="#2b343b"/><text x="330.0" y="136" font-size="16" text-anchor="middle" fill="#e8ecef">C/F</text>
+<rect x="353.0" y="114" width="38" height="32" rx="5" fill="#2b343b"/><text x="372.0" y="136" font-size="16" text-anchor="middle" fill="#e8ecef">K</text>
+<rect x="513.0" y="56" width="94" height="68" rx="9" fill="#1d242a" stroke="#c9a26b" stroke-width="2"/>
+<text x="560" y="75" font-size="16" font-weight="bold" text-anchor="middle" fill="#c9a26b">Rookscar</text>
+<rect x="520.0" y="84" width="38" height="32" rx="5" fill="#2b343b"/><text x="539.0" y="106" font-size="16" text-anchor="middle" fill="#e8ecef">C</text>
+<rect x="562.0" y="84" width="38" height="32" rx="5" fill="#2b343b"/><text x="581.0" y="106" font-size="16" text-anchor="middle" fill="#e8ecef">F</text>
+<rect x="746.0" y="106" width="108" height="68" rx="9" fill="#1d242a" stroke="#c9a26b" stroke-width="2"/>
+<text x="800" y="125" font-size="16" font-weight="bold" text-anchor="middle" fill="#c9a26b">Nine Wells</text>
+<rect x="760.0" y="134" width="38" height="32" rx="5" fill="#2b343b"/><text x="779.0" y="156" font-size="16" text-anchor="middle" fill="#e8ecef">T</text>
+<rect x="802.0" y="134" width="38" height="32" rx="5" fill="#2b343b"/><text x="821.0" y="156" font-size="16" text-anchor="middle" fill="#e8ecef">C/L</text>
+<rect x="421.5" y="201" width="117" height="68" rx="9" fill="#1d242a" stroke="#c9a26b" stroke-width="2"/>
+<text x="480" y="220" font-size="16" font-weight="bold" text-anchor="middle" fill="#c9a26b">Tallow Hill</text>
+<rect x="440.0" y="229" width="38" height="32" rx="5" fill="#2b343b"/><text x="459.0" y="251" font-size="16" text-anchor="middle" fill="#e8ecef">C</text>
+<rect x="482.0" y="229" width="38" height="32" rx="5" fill="#2b343b"/><text x="501.0" y="251" font-size="16" text-anchor="middle" fill="#e8ecef">F/K</text>
+<rect x="653.0" y="231" width="94" height="68" rx="9" fill="#1d242a" stroke="#8fb8a8" stroke-width="2"/>
+<text x="700" y="250" font-size="16" font-weight="bold" text-anchor="middle" fill="#8fb8a8">Weir End</text>
+<rect x="660.0" y="259" width="38" height="32" rx="5" fill="#2b343b"/><text x="679.0" y="281" font-size="16" text-anchor="middle" fill="#e8ecef">C/F</text>
+<rect x="702.0" y="259" width="38" height="32" rx="5" fill="#2b343b"/><text x="721.0" y="281" font-size="16" text-anchor="middle" fill="#e8ecef">L/K</text>
+<rect x="225.5" y="286" width="99" height="68" rx="9" fill="#1d242a" stroke="#8fb8a8" stroke-width="2"/>
+<text x="275" y="305" font-size="16" font-weight="bold" text-anchor="middle" fill="#8fb8a8">Old Ferry</text>
+<rect x="235.0" y="314" width="38" height="32" rx="5" fill="#2b343b"/><text x="254.0" y="336" font-size="16" text-anchor="middle" fill="#e8ecef">L</text>
+<rect x="277.0" y="314" width="38" height="32" rx="5" fill="#2b343b"/><text x="296.0" y="336" font-size="16" text-anchor="middle" fill="#e8ecef">T</text>
+<rect x="492.0" y="356" width="136" height="68" rx="9" fill="#1d242a" stroke="#8fb8a8" stroke-width="2"/>
+<text x="560" y="375" font-size="16" font-weight="bold" text-anchor="middle" fill="#8fb8a8">Forkwater</text>
+<rect x="499.0" y="384" width="38" height="32" rx="5" fill="#2b343b"/><text x="518.0" y="406" font-size="16" text-anchor="middle" fill="#e8ecef">F</text>
+<rect x="541.0" y="384" width="38" height="32" rx="5" fill="#2b343b"/><text x="560.0" y="406" font-size="16" text-anchor="middle" fill="#e8ecef">L/G</text>
+<rect x="583.0" y="384" width="38" height="32" rx="5" fill="#2b343b"/><text x="602.0" y="406" font-size="16" text-anchor="middle" fill="#e8ecef">T/K</text>
+<rect x="736.0" y="376" width="108" height="68" rx="9" fill="#1d242a" stroke="#8fb8a8" stroke-width="2"/>
+<text x="790" y="395" font-size="16" font-weight="bold" text-anchor="middle" fill="#8fb8a8">Copperlamp</text>
+<rect x="750.0" y="404" width="38" height="32" rx="5" fill="#2b343b"/><text x="769.0" y="426" font-size="16" text-anchor="middle" fill="#e8ecef">F/G</text>
+<rect x="792.0" y="404" width="38" height="32" rx="5" fill="#2b343b"/><text x="811.0" y="426" font-size="16" text-anchor="middle" fill="#e8ecef">K</text>
+<rect x="342.5" y="436" width="135" height="68" rx="9" fill="#1d242a" stroke="#8fb8a8" stroke-width="2"/>
+<text x="410" y="455" font-size="16" font-weight="bold" text-anchor="middle" fill="#8fb8a8">Miller's Rest</text>
+<rect x="370.0" y="464" width="38" height="32" rx="5" fill="#2b343b"/><text x="389.0" y="486" font-size="16" text-anchor="middle" fill="#e8ecef">L</text>
+<rect x="412.0" y="464" width="38" height="32" rx="5" fill="#2b343b"/><text x="431.0" y="486" font-size="16" text-anchor="middle" fill="#e8ecef">T/L</text>
+<rect x="557.0" y="556" width="136" height="68" rx="9" fill="#1d242a" stroke="#7fb0d6" stroke-width="2"/>
+<text x="625" y="575" font-size="16" font-weight="bold" text-anchor="middle" fill="#7fb0d6">Lanternquay</text>
+<rect x="564.0" y="584" width="38" height="32" rx="5" fill="#2b343b"/><text x="583.0" y="606" font-size="16" text-anchor="middle" fill="#e8ecef">L/G</text>
+<rect x="606.0" y="584" width="38" height="32" rx="5" fill="#2b343b"/><text x="625.0" y="606" font-size="16" text-anchor="middle" fill="#e8ecef">L/K</text>
+<rect x="648.0" y="584" width="38" height="32" rx="5" fill="#2b343b"/><text x="667.0" y="606" font-size="16" text-anchor="middle" fill="#e8ecef">T/F</text>
+<rect x="473.0" y="721" width="94" height="68" rx="9" fill="#1d242a" stroke="#7fb0d6" stroke-width="2"/>
+<text x="520" y="740" font-size="16" font-weight="bold" text-anchor="middle" fill="#7fb0d6">Saltpan</text>
+<rect x="480.0" y="749" width="38" height="32" rx="5" fill="#2b343b"/><text x="499.0" y="771" font-size="16" text-anchor="middle" fill="#e8ecef">G</text>
+<rect x="522.0" y="749" width="38" height="32" rx="5" fill="#2b343b"/><text x="541.0" y="771" font-size="16" text-anchor="middle" fill="#e8ecef">C/K</text>
+<rect x="776.0" y="601" width="108" height="68" rx="9" fill="#1d242a" stroke="#7fb0d6" stroke-width="2"/>
+<text x="830" y="620" font-size="16" font-weight="bold" text-anchor="middle" fill="#7fb0d6">Shellhaven</text>
+<rect x="790.0" y="629" width="38" height="32" rx="5" fill="#2b343b"/><text x="809.0" y="651" font-size="16" text-anchor="middle" fill="#e8ecef">L/G</text>
+<rect x="832.0" y="629" width="38" height="32" rx="5" fill="#2b343b"/><text x="851.0" y="651" font-size="16" text-anchor="middle" fill="#e8ecef">T/L</text>
+<rect x="76.0" y="421" width="108" height="68" rx="9" fill="#1d242a" stroke="#b79bd0" stroke-width="2"/>
+<text x="130" y="440" font-size="16" font-weight="bold" text-anchor="middle" fill="#b79bd0">Heronsgate</text>
+<rect x="90.0" y="449" width="38" height="32" rx="5" fill="#2b343b"/><text x="109.0" y="471" font-size="16" text-anchor="middle" fill="#e8ecef">L/G</text>
+<rect x="132.0" y="449" width="38" height="32" rx="5" fill="#2b343b"/><text x="151.0" y="471" font-size="16" text-anchor="middle" fill="#e8ecef">T</text>
+<rect x="220.5" y="556" width="99" height="68" rx="9" fill="#1d242a" stroke="#b79bd0" stroke-width="2"/>
+<text x="270" y="575" font-size="16" font-weight="bold" text-anchor="middle" fill="#b79bd0">Blackreed</text>
+<rect x="230.0" y="584" width="38" height="32" rx="5" fill="#2b343b"/><text x="249.0" y="606" font-size="16" text-anchor="middle" fill="#e8ecef">C/K</text>
+<rect x="272.0" y="584" width="38" height="32" rx="5" fill="#2b343b"/><text x="291.0" y="606" font-size="16" text-anchor="middle" fill="#e8ecef">L</text>
+<rect x="42.0" y="621" width="136" height="68" rx="9" fill="#1d242a" stroke="#b79bd0" stroke-width="2"/>
+<text x="110" y="640" font-size="16" font-weight="bold" text-anchor="middle" fill="#b79bd0">Stiltmarket</text>
+<rect x="49.0" y="649" width="38" height="32" rx="5" fill="#2b343b"/><text x="68.0" y="671" font-size="16" text-anchor="middle" fill="#e8ecef">L/G</text>
+<rect x="91.0" y="649" width="38" height="32" rx="5" fill="#2b343b"/><text x="110.0" y="671" font-size="16" text-anchor="middle" fill="#e8ecef">K/G</text>
+<rect x="133.0" y="649" width="38" height="32" rx="5" fill="#2b343b"/><text x="152.0" y="671" font-size="16" text-anchor="middle" fill="#e8ecef">T</text>
+<rect x="362.5" y="591" width="135" height="68" rx="9" fill="#1d242a" stroke="#b79bd0" stroke-width="2"/>
+<text x="430" y="610" font-size="16" font-weight="bold" text-anchor="middle" fill="#b79bd0">Egret Landing</text>
+<rect x="390.0" y="619" width="38" height="32" rx="5" fill="#2b343b"/><text x="409.0" y="641" font-size="16" text-anchor="middle" fill="#e8ecef">K</text>
+<rect x="432.0" y="619" width="38" height="32" rx="5" fill="#2b343b"/><text x="451.0" y="641" font-size="16" text-anchor="middle" fill="#e8ecef">T/F</text>
+<rect x="208.5" y="756" width="153" height="68" rx="9" fill="#1d242a" stroke="#b79bd0" stroke-width="2"/>
+<text x="285" y="775" font-size="16" font-weight="bold" text-anchor="middle" fill="#b79bd0">Mangrove Stairs</text>
+<rect x="245.0" y="784" width="38" height="32" rx="5" fill="#2b343b"/><text x="264.0" y="806" font-size="16" text-anchor="middle" fill="#e8ecef">T</text>
+<rect x="287.0" y="784" width="38" height="32" rx="5" fill="#2b343b"/><text x="306.0" y="806" font-size="16" text-anchor="middle" fill="#e8ecef">G/K</text>
+<rect x="930.5" y="256" width="99" height="68" rx="9" fill="#1d242a" stroke="#d79a94" stroke-width="2"/>
+<text x="980" y="275" font-size="16" font-weight="bold" text-anchor="middle" fill="#d79a94">Lotusmere</text>
+<rect x="940.0" y="284" width="38" height="32" rx="5" fill="#2b343b"/><text x="959.0" y="306" font-size="16" text-anchor="middle" fill="#e8ecef">T</text>
+<rect x="982.0" y="284" width="38" height="32" rx="5" fill="#2b343b"/><text x="1001.0" y="306" font-size="16" text-anchor="middle" fill="#e8ecef">L/K</text>
+<rect x="896.0" y="446" width="108" height="68" rx="9" fill="#1d242a" stroke="#d79a94" stroke-width="2"/>
+<text x="950" y="465" font-size="16" font-weight="bold" text-anchor="middle" fill="#d79a94">Siltbridge</text>
+<rect x="910.0" y="474" width="38" height="32" rx="5" fill="#2b343b"/><text x="929.0" y="496" font-size="16" text-anchor="middle" fill="#e8ecef">L/G</text>
+<rect x="952.0" y="474" width="38" height="32" rx="5" fill="#2b343b"/><text x="971.0" y="496" font-size="16" text-anchor="middle" fill="#e8ecef">C/F</text>
+<rect x="1035.5" y="576" width="99" height="68" rx="9" fill="#1d242a" stroke="#d79a94" stroke-width="2"/>
+<text x="1085" y="595" font-size="16" font-weight="bold" text-anchor="middle" fill="#d79a94">Drumfield</text>
+<rect x="1045.0" y="604" width="38" height="32" rx="5" fill="#2b343b"/><text x="1064.0" y="626" font-size="16" text-anchor="middle" fill="#e8ecef">K</text>
+<rect x="1087.0" y="604" width="38" height="32" rx="5" fill="#2b343b"/><text x="1106.0" y="626" font-size="16" text-anchor="middle" fill="#e8ecef">L/T</text>
+<rect x="61.1" y="161" width="97.8" height="48" rx="24" fill="#e8ecef"/><text x="110" y="184" font-size="15" font-weight="bold" text-anchor="middle" fill="#12161a">Hill Fair</text><text x="110" y="200" font-size="12" text-anchor="middle" fill="#3b454d">always open</text>
+<rect x="632.4" y="786" width="155.2" height="48" rx="24" fill="#e8ecef"/><text x="710" y="809" font-size="15" font-weight="bold" text-anchor="middle" fill="#12161a">Harbour Exchange</text><text x="710" y="825" font-size="12" text-anchor="middle" fill="#3b454d">always open</text>
+<rect x="910.6" y="766" width="138.79999999999998" height="48" rx="24" fill="#e8ecef"/><text x="980" y="789" font-size="15" font-weight="bold" text-anchor="middle" fill="#12161a">Deepwater Pier</text><text x="980" y="805" font-size="12" text-anchor="middle" fill="#3b454d">always open</text>
+<rect x="12.400000000000006" y="806" width="155.2" height="48" rx="24" fill="#e8ecef"/><text x="90" y="829" font-size="15" font-weight="bold" text-anchor="middle" fill="#12161a">Reedgate Customs</text><text x="90" y="845" font-size="12" text-anchor="middle" fill="#3b454d">3+ players</text>
+<rect x="1044.7" y="106" width="130.6" height="48" rx="24" fill="#e8ecef"/><text x="1110" y="129" font-size="15" font-weight="bold" text-anchor="middle" fill="#12161a">Sunrise Depot</text><text x="1110" y="145" font-size="12" text-anchor="middle" fill="#3b454d">4 players</text>
+<line x1="40" y1="925" x2="90" y2="925" stroke="#56616b" stroke-width="6"/>
+<text x="102" y="930" font-size="15" fill="#e8ecef">boat, then rail</text>
+<line x1="270" y1="925" x2="320" y2="925" stroke="#8b939b" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+<text x="332" y="930" font-size="15" fill="#e8ecef">rail only</text>
+<line x1="450" y1="925" x2="500" y2="925" stroke="#4f9fd8" stroke-width="5"/>
+<text x="512" y="930" font-size="15" fill="#e8ecef">boat only</text>
+<text x="640" y="930" font-size="15" fill="#e8ecef"><tspan fill="#e3b75f">+tea</tspan> rail here uses 1 tea    <tspan fill="#6fc0e8" dx="14">low</tspan> no new rail in the high-water round</text>
+<text x="40" y="961" font-size="15" fill="#e8ecef">C colliery   F forge   T teahouse   L loom   K kiln   G glassworks. One box is one building site; C/F means either fits.</text>
+<rect x="40" y="977" width="14" height="14" rx="3" fill="#c9a26b"/><text x="60" y="989" font-size="15" fill="#e8ecef">Uplands (always open)</text>
+<rect x="265" y="977" width="14" height="14" rx="3" fill="#8fb8a8"/><text x="285" y="989" font-size="15" fill="#e8ecef">Midriver (always open)</text>
+<rect x="490" y="977" width="14" height="14" rx="3" fill="#7fb0d6"/><text x="510" y="989" font-size="15" fill="#e8ecef">Lantern Coast (always open)</text>
+<rect x="715" y="977" width="14" height="14" rx="3" fill="#b79bd0"/><text x="735" y="989" font-size="15" fill="#e8ecef">West Arm (3+ players)</text>
+<rect x="940" y="977" width="14" height="14" rx="3" fill="#d79a94"/><text x="960" y="989" font-size="15" fill="#e8ecef">East Fens (4 players)</text>
+</svg>

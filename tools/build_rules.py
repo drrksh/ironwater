@@ -58,3 +58,10 @@ if "--check" in sys.argv:
     ok = P.exists() and P.read_text() == out
     print("RULES.md is up to date" if ok else "RULES.md is stale: run tools/build_rules.py"); sys.exit(not ok)
 P.write_text(out)
+
+# The same text as a web page, for the Rules button in the game.
+import markdown
+html = markdown.markdown(re.sub(r"^<!--.*?-->\n", "", out), extensions=["tables"]).replace('src="map.svg"', 'src="/map.svg"')
+(R / "web/public/rules.html").write_text(f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Ironwater rules</title>
+<style>body{{background:#143946;color:#e8ecdf;font:16px/1.6 'IBM Plex Sans',system-ui,sans-serif;max-width:46em;margin:0 auto;padding:20px}}h1,h2,h3{{font-family:Bitter,Georgia,serif;line-height:1.25;margin:1.6em 0 .5em}}table{{border-collapse:collapse;display:block;overflow-x:auto;margin:1em 0}}td,th{{padding:5px 10px;border-bottom:1px solid #2f5a68;text-align:left}}img{{max-width:100%}}a{{color:#f4dd9b}}</style>{html}</html>""", encoding="utf-8")
+(R / "web/public/map.svg").write_text((R / "docs/map.svg").read_text())

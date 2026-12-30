@@ -1,0 +1,627 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Ironwater rules</title>
+<style>body{background:#143946;color:#e8ecdf;font:16px/1.6 'IBM Plex Sans',system-ui,sans-serif;max-width:46em;margin:0 auto;padding:20px}h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.25;margin:1.6em 0 .5em}table{border-collapse:collapse;display:block;overflow-x:auto;margin:1em 0}td,th{padding:5px 10px;border-bottom:1px solid #2f5a68;text-align:left}img{max-width:100%}a{color:#f4dd9b}</style><h1>Ironwater rules</h1>
+<p>Version 1.0. Every number in this book comes from the files in <code>data/</code>. The tables are generated from those files, so a balance change never leaves the rules out of date.</p>
+<p>The monsoon has gone, the river is high, and four families want to be the ones who bring industry to the delta. You build collieries, looms and glassworks, connect them by boat and later by rail, and sell what they make to the demand houses at the edges of the map. The game is for 2 to 4 players, and any seat can be a bot. The highest score at the end wins.</p>
+<p><img alt="The delta" src="/map.svg" /></p>
+<h2>The idea in one minute</h2>
+<p>You play cards to put buildings on the map. A new building is only a promise: it scores nothing until it is established. A colliery, forge or teahouse becomes established when everything it holds has been used up, by anyone. A loom, kiln or glassworks becomes established when you sell its goods.</p>
+<p>Established buildings raise your income at once and score points at the end of each era. Your links score too, and they score more when the towns at their ends are full of established buildings, whoever owns them. That is why helping a neighbour is often good for you.</p>
+<p>There are two eras. In the River era you link towns with boats. Then the boats and the oldest buildings are cleared away, and the Rail era starts on what is left.</p>
+<h2>Words used in these rules</h2>
+<p>A <strong>town</strong> has two or three <strong>sites</strong>. Each site holds one building and lists the industries allowed there.</p>
+<p>Two places are <strong>connected</strong> if you can travel between them along links that have already been laid. It does not matter who owns the links or how many there are. You may travel through demand houses. A town is always connected to itself.</p>
+<p>Your <strong>network</strong> is every town where you own a building, plus every place at either end of a link you own.</p>
+<p><strong>Fuel</strong> and <strong>ore</strong> are used up when you build. <strong>Tea</strong> is used up when you sell goods and when you lay some railways. Money is counted in <strong>cowries</strong>.</p>
+<h2>Setting up</h2>
+<ol>
+<li>Open the map for your number of players. Regions, routes and demand houses that are closed are not used, and a route is closed if either of its ends is.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Players</th>
+<th>Open regions</th>
+<th>Open demand houses</th>
+<th>Rounds per era</th>
+<th>Cards, River</th>
+<th>Cards, Rail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>Uplands, Midriver, Lantern Coast</td>
+<td>Hill Fair, Harbour Exchange, Deepwater Pier</td>
+<td>9</td>
+<td>34</td>
+<td>36</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Uplands, Midriver, Lantern Coast, West Arm</td>
+<td>Hill Fair, Harbour Exchange, Deepwater Pier, Reedgate Customs</td>
+<td>9</td>
+<td>51</td>
+<td>54</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Uplands, Midriver, Lantern Coast, West Arm, East Fens</td>
+<td>Hill Fair, Harbour Exchange, Deepwater Pier, Reedgate Customs, Sunrise Depot</td>
+<td>8</td>
+<td>60</td>
+<td>64</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Fill the fuel and ore markets to their starting levels (see "Fuel and ore").</li>
+<li>Shuffle the demand tokens and put one on each stall of the open demand houses. Give each open house one random bonus. All of these are public.</li>
+<li>Each player takes 22 cowries, income 0, 1 tea flask, 12 link tokens and a full set of building tiles.</li>
+<li>Shuffle the deck. Without looking, put cards aside until exactly the number in the table is left. Nobody gets to look at the cards put aside.</li>
+<li>Deal 6 cards to each player and choose a random turn order.</li>
+</ol>
+<h2>A round</h2>
+<p>Players take turns in turn order. On your turn you take 2 actions, which can be the same action twice. In the very first round of the game each player takes only 1.</p>
+<p>Every action costs you one card from your hand. Only Build cares which card it is. For the other actions you can discard anything, wildcards included. Discarded cards are public.</p>
+<p>When your actions are done, draw back up to 6 cards. Once the deck is empty you stop drawing, and the era ends when every hand is empty. The deck is cut so that everyone runs out in the same round.</p>
+<p>When all players have had a turn:</p>
+<ol>
+<li>Work out the new turn order. The player who spent the least this round goes first next round, and the one who spent the most goes last. Players who spent the same keep their current order. Money paid to another player for tea counts as spent.</li>
+<li>Everyone collects their income in cowries. If your income is negative you pay instead. For each cowrie you cannot pay you lose 2 points, and points can go below zero. Skip this step in the final round of the game.</li>
+</ol>
+<h2>The seven actions</h2>
+<h3>Build</h3>
+<p>Put your lowest remaining tile of one industry on an empty site that allows it.</p>
+<p>The card decides where you can build:</p>
+<ul>
+<li>A town card lets you build any industry that the named town allows. The town does not have to be in your network.</li>
+<li>An industry card lets you build that industry in any town in your network. If you have nothing on the map, you may build it anywhere.</li>
+<li>A wild town card works as any town card, and a wild industry card as any industry card.</li>
+</ul>
+<p>Pay the cost in cowries and supply the fuel and ore. They must be able to reach the town you are building in. Then place the tile. A new colliery, forge or teahouse gets its full stock of fuel, ore or tea.</p>
+<p>In the River era you can own 1 building per town. In the Rail era you can own 2.</p>
+<p>You may also build on top of your own building if the new one is the same industry and a higher tier. The old tile leaves the game along with anything still stored on it. You keep the income it gave you, but it will not score again. You can never build over another player.</p>
+<p>Tier 1 tiles cannot be built in the Rail era. If one is still on top of your pile when rail arrives, you have to clear it away with Upgrade before you can build that industry.</p>
+<h3>Link</h3>
+<p>Lay a link on an open route that has none. One end must be in your network, unless you have nothing on the map, in which case you can start anywhere. Each route holds one link, and each player has 12 link tokens per era.</p>
+<p>In the River era a boat link costs 3 cowries and you lay 1 per action.</p>
+<p>In the Rail era you may lay one or two links with a single action. The first costs 6 cowries and the second 9. Each also uses 1 fuel. On routes marked "+tea" the crew needs feeding, so the link uses 1 tea as well. The fuel and tea must be able to reach either end of the new link, and the link itself counts as already laid when you check. Finish the first link before you start the second.</p>
+<h3>Upgrade</h3>
+<p>Throw away one or two of your unbuilt tiles to reach better ones. Always take the lowest tile of an industry. Both can come from the same industry. Each tile thrown away uses 1 ore, which must be able to reach your network.</p>
+<h3>Sell</h3>
+<p>Make as many sales as you like with this one action, in any order. You must make at least one. There are two kinds.</p>
+<p>You can sell goods. Choose one of your looms, kilns or glassworks that is not yet established, and a demand house it is connected to. The house needs a stall that wants those goods (or wants anything) and is not full. Use the amount of tea shown on the tile. The stall pays you 4 cowries if this is its first sale of the era, 2 for the second and 0 for the third, and then it is full. Your building is now established. If this is the first sale of the era to that house, take its bonus.</p>
+<p>You can also ship stock. Choose one of your collieries or forges that is connected to a demand house, and move any number of its units into empty spaces in the market. Each unit goes into the dearest empty space and pays you the price printed there. If that empties the building, it is established.</p>
+<h3>Borrow</h3>
+<p>Take 1 to 3 notes. Each note gives you 12 cowries now and lowers your income by 1 for the rest of the game. Notes cannot be paid back. You cannot borrow below an income of -8. The bank closes for the last 3 rounds of the Rail era.</p>
+<h3>Scout</h3>
+<p>Discard one extra card as well as the usual one, then take a wild town or a wild industry card. You can only Scout if you have no wildcard in your hand. Wildcards never run out.</p>
+<h3>Pass</h3>
+<p>Discard a card and do nothing.</p>
+<h2>Fuel and ore</h2>
+<p>When you need fuel or ore, choose a source for each unit separately. There are two kinds of source, and you are free to use either.</p>
+<p>The first is any colliery (for fuel) or forge (for ore) that is connected to where the unit is needed. It can belong to anyone, and it is free. Taking the last unit establishes the building for its owner, so using a rival's coal saves you money but may hand them income and points.</p>
+<p>The second is the market. Take the cheapest unit there and pay its price, so each purchase makes the next one dearer. When the market is empty you can still buy at the last price in the table. If the place where you need the unit is not connected to an open demand house, porters carry it in and you pay 2 extra per unit.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Prices, cheapest first</th>
+<th>Units at the start</th>
+<th>Price when empty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fuel</td>
+<td>2 2 2 3 3 3 4 4 4 6 6 6</td>
+<td>10 of 12 (the cheapest spaces are empty)</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Ore</td>
+<td>3 3 3 4 4 5 5 6 7</td>
+<td>7 of 9 (the cheapest spaces are empty)</td>
+<td>9</td>
+</tr>
+</tbody>
+</table>
+<p>"Where the unit is needed" is the town for Build, either end of the new link for Link, and any place in your network for Upgrade. If you have no network yet, you can only Upgrade with ore from the market, and you pay the porters.</p>
+<p>The markets do not refill by themselves. They fill when players ship stock. At the start of the Rail era each market that has fallen below its starting level is topped back up to it.</p>
+<h2>Tea</h2>
+<p>You can take each unit of tea from:</p>
+<ul>
+<li>a teahouse of yours that is connected to where the tea is needed, for free</li>
+<li>another player's connected teahouse, paying its owner 2 cowries</li>
+<li>your own tea flask, which works anywhere</li>
+</ul>
+<p>When you sell, the tea must reach the town of the building that is selling. When you lay rail, it must reach either end of the new link. A teahouse is established when its last tea is taken. You get 1 flask at the start of each era, and unused flasks are lost when the era ends.</p>
+<h2>High water</h2>
+<p>Round 4 of each era is the high-water round. Everybody knows it is coming.</p>
+<p>In the River era the boats run fast: a Link action lays up to 2 boat links instead of one, at the normal price for each.</p>
+<p>In the Rail era the low ground floods: no rail can be laid on routes marked "low" during that round. Rail already laid there is safe.</p>
+<h2>End of an era</h2>
+<p>Score in this order:</p>
+<ol>
+<li>Links. Each of your links scores the total link value of all established buildings in the towns at its two ends, whoever owns them. An end at a demand house is worth 1.</li>
+<li>Buildings. Each of your established buildings scores its points. Buildings that are not established score nothing.</li>
+</ol>
+<p>After the River era, take away all links and every tier 1 building, established or not. Buildings of tier 2 and above stay with their stock, and can score again at the end of the Rail era. Everyone keeps their cash, income and unbuilt tiles. Then:</p>
+<ol>
+<li>Top up the markets.</li>
+<li>Shuffle all the demand tokens and bonuses and deal new ones to the open houses. All stalls are empty again.</li>
+<li>Take back your link tokens and one new tea flask.</li>
+<li>Shuffle the whole deck, including the cards put aside earlier. Cut it to the Rail number and deal 6 cards each. Used wildcards do not go in.</li>
+</ol>
+<p>Turn order carries over from the last round of the River era.</p>
+<p>After the Rail era is scored, the player with the most points wins. If there is a tie, the higher income wins, then the most cash. If it is still tied, the win is shared. Money left over is worth nothing else.</p>
+<h2>Industries</h2>
+<p>Income is what you gain when the building is established. Income can never go above 30.</p>
+<h3>Colliery</h3>
+<p>Holds fuel.</p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Tiles</th>
+<th>Cost</th>
+<th>Fuel</th>
+<th>Ore</th>
+<th>Stock</th>
+<th>Points</th>
+<th>Income</th>
+<th>Link value</th>
+<th>Eras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>1</td>
+<td>+3</td>
+<td>1</td>
+<td>River only</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
+<td>3</td>
+<td>+3</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>13</td>
+<td>0</td>
+<td>1</td>
+<td>6</td>
+<td>6</td>
+<td>+4</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+</tbody>
+</table>
+<h3>Forge</h3>
+<p>Holds ore.</p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Tiles</th>
+<th>Cost</th>
+<th>Fuel</th>
+<th>Ore</th>
+<th>Stock</th>
+<th>Points</th>
+<th>Income</th>
+<th>Link value</th>
+<th>Eras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>7</td>
+<td>1</td>
+<td>0</td>
+<td>3</td>
+<td>2</td>
+<td>+3</td>
+<td>1</td>
+<td>River only</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>10</td>
+<td>1</td>
+<td>0</td>
+<td>4</td>
+<td>4</td>
+<td>+3</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+<td>14</td>
+<td>2</td>
+<td>0</td>
+<td>6</td>
+<td>8</td>
+<td>+4</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+</tbody>
+</table>
+<h3>Teahouse</h3>
+<p>Holds tea.</p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Tiles</th>
+<th>Cost</th>
+<th>Fuel</th>
+<th>Ore</th>
+<th>Stock</th>
+<th>Points</th>
+<th>Income</th>
+<th>Link value</th>
+<th>Eras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>+2</td>
+<td>2</td>
+<td>River only</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>8</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>4</td>
+<td>+2</td>
+<td>2</td>
+<td>Both</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>11</td>
+<td>0</td>
+<td>1</td>
+<td>3</td>
+<td>7</td>
+<td>+3</td>
+<td>2</td>
+<td>Both</td>
+</tr>
+</tbody>
+</table>
+<h3>Loom</h3>
+<p>Sells cloth.</p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Tiles</th>
+<th>Cost</th>
+<th>Fuel</th>
+<th>Ore</th>
+<th>Tea to sell</th>
+<th>Points</th>
+<th>Income</th>
+<th>Link value</th>
+<th>Eras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>4</td>
+<td>+3</td>
+<td>1</td>
+<td>River only</td>
+</tr>
+<tr>
+<td>2</td>
+<td>3</td>
+<td>14</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>7</td>
+<td>+3</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+<tr>
+<td>3</td>
+<td>3</td>
+<td>18</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>11</td>
+<td>+4</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+</tbody>
+</table>
+<h3>Kiln</h3>
+<p>Sells pottery.</p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Tiles</th>
+<th>Cost</th>
+<th>Fuel</th>
+<th>Ore</th>
+<th>Tea to sell</th>
+<th>Points</th>
+<th>Income</th>
+<th>Link value</th>
+<th>Eras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>12</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>6</td>
+<td>+2</td>
+<td>1</td>
+<td>River only</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>17</td>
+<td>2</td>
+<td>0</td>
+<td>1</td>
+<td>11</td>
+<td>+2</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+<td>22</td>
+<td>3</td>
+<td>0</td>
+<td>2</td>
+<td>18</td>
+<td>+3</td>
+<td>2</td>
+<td>Both</td>
+</tr>
+</tbody>
+</table>
+<h3>Glassworks</h3>
+<p>Sells glass.</p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Tiles</th>
+<th>Cost</th>
+<th>Fuel</th>
+<th>Ore</th>
+<th>Tea to sell</th>
+<th>Points</th>
+<th>Income</th>
+<th>Link value</th>
+<th>Eras</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>8</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>+4</td>
+<td>1</td>
+<td>River only</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>13</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>6</td>
+<td>+5</td>
+<td>1</td>
+<td>Both</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>17</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>10</td>
+<td>+6</td>
+<td>2</td>
+<td>Both</td>
+</tr>
+</tbody>
+</table>
+<h2>Demand houses</h2>
+<p>Each open house has 2 stalls. A "shut" stall buys nothing this era.</p>
+<table>
+<thead>
+<tr>
+<th>Players</th>
+<th>Cloth</th>
+<th>Pottery</th>
+<th>Glass</th>
+<th>Any</th>
+<th>Shut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Each house also gets one of these bonuses per era, for whoever sells there first:</p>
+<table>
+<thead>
+<tr>
+<th>Bonus</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full purse</td>
+<td>Take 8 cowries</td>
+</tr>
+<tr>
+<td>Patron</td>
+<td>Score 4 points now</td>
+</tr>
+<tr>
+<td>Contract</td>
+<td>Raise your income by 2</td>
+</tr>
+<tr>
+<td>Tea caddy</td>
+<td>Take 2 tea flasks</td>
+</tr>
+<tr>
+<td>Workshop visit</td>
+<td>You may throw away 1 unbuilt tile, as in Upgrade, without using ore</td>
+</tr>
+</tbody>
+</table>
+<h2>The deck</h2>
+<table>
+<thead>
+<tr>
+<th>Players</th>
+<th>Town cards</th>
+<th>Colliery</th>
+<th>Forge</th>
+<th>Teahouse</th>
+<th>Loom</th>
+<th>Kiln</th>
+<th>Glassworks</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>2 for each of 12 towns</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>40</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2 for each of 17 towns</td>
+<td>4</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>3</td>
+<td>4</td>
+<td>60</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2 for each of 20 towns</td>
+<td>5</td>
+<td>4</td>
+<td>6</td>
+<td>7</td>
+<td>4</td>
+<td>4</td>
+<td>70</td>
+</tr>
+</tbody>
+</table>
+<h2>Examples</h2>
+<h3>A first turn</h3>
+<p>Asha has 22 cowries. She plays the Old Ferry card and builds a tier 1 loom for 10, which leaves her with 12. Next round she lays a boat link from Old Ferry to Hill Fair for 3, leaving 9, and then uses Sell. Hill Fair has a cloth stall, and she uses her tea flask. The stall pays 4 for its first sale, so she has 13. The loom is established and her income goes up by 3. She was first to sell at Hill Fair, so she also takes its bonus.</p>
+<h3>Using a rival's coal</h3>
+<p>Ben wants to build a tier 2 loom at Miller's Rest. It costs 14 cowries and 1 fuel. Miller's Rest is connected to Asha's tier 1 colliery at Cinderfall, which has 1 fuel left. If Ben takes it, he pays nothing for fuel, but Asha's colliery is established: her income goes up by 3 and she will score the colliery at the end of the era. If he buys from the market instead, he pays the market price, plus 2 for porters unless Miller's Rest is connected to an open demand house.</p>
+<h3>Scoring a link</h3>
+<p>At the end of the River era, Asha owns the link from Old Ferry to Miller's Rest. Old Ferry has her established tier 1 loom (link value 1) and Ben's established tier 1 teahouse (link value 2). Miller's Rest has Ben's tier 2 loom, which he has not sold from, so it counts for nothing. Asha's link scores 3 points. Ben scores nothing for the link, but he scores his teahouse.</p>
+<h2>What each player can see</h2>
+<p>Everything on the table is public: the map, cash, income, points, unbuilt tiles, markets, stalls, bonuses, the discard pile, the action log, how many cards each player holds and who has taken a wildcard. The only secrets are the cards in other players' hands, the order of the deck and the cards put aside at the start of an era. Bots see exactly what a person in the same seat would see.</p></html>

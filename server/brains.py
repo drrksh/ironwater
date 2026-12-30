@@ -27,12 +27,9 @@ def hint(obs):
     v = obs.view(); before = core.evaluate(obs, obs.viewer, WEIGHTS)
     if v["phase"] != "main":
         a = core.decide(obs, dict(kind="planner", weights=WEIGHTS), 1); return dict(actions=a, text=f"I would {describe(v, a, 'now')}.", why="")
-    ops = core.options(obs, WEIGHTS, 14, 8); pick = ops[0]
     best, _, top = core.expert_search(obs, dict(kind="expert", weights=WEIGHTS, ms=600, threads=CORES), secrets.randbits(62))
-    pick = next((o for o in ops if o["actions"] == best), None) or dict(actions=best, then=[], terms=None)
-    if pick["terms"] is None:
-        return dict(actions=best, text=f"I would {describe(v, best, 'now')}.", why="It came out best when I played the position forward many times.")
-    return dict(actions=best, text=f"I would {describe(v, best, 'now')}.", why=reason(before, pick["terms"]))
+    after = _after(obs, best).observation(obs.viewer)
+    return dict(actions=best, text=f"I would {describe(v, best, 'now')}.", why=reason(before, core.evaluate(after, obs.viewer, WEIGHTS)))
 
 def explain(obs_before, obs_after, codes):
     """Why a bot did something, seen from the bot's own seat. The text never mentions cards in hand."""

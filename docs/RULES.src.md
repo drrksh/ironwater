@@ -1,6 +1,6 @@
 # Ironwater rules
 
-Version 0.1, waiting for approval. Every number in this book comes from the files in `data/`. The tables are generated from those files, so a balance change never leaves the rules out of date.
+Version 1.0. Every number in this book comes from the files in `data/`. The tables are generated from those files, so a balance change never leaves the rules out of date.
 
 The monsoon has gone, the river is high, and four families want to be the ones who bring industry to the delta. You build collieries, looms and glassworks, connect them by boat and later by rail, and sell what they make to the demand houses at the edges of the map. The game is for 2 to 4 players, and any seat can be a bot. The highest score at the end wins.
 
