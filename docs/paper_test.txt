@@ -1,0 +1,70 @@
+Output of: paper_sim.py 100 greedy
+
+=== 2 players, 100 games, greedy
+points: mean 93  winner 102  last 83 | after River 24
+wins by seat: [55, 45]
+points per player from: {'links rail': 27.9, 'loom': 13.7, 'links river': 12.6, 'kiln': 10.5, 'glassworks': 9.3, 'colliery': 6.4, 'forge': 6.2, 'teahouse': 5.4, 'bonus': 1.6, 'unpaid': -0.9}
+  round  cash income fuel ore (averages, end of round)
+  river 1   9.1   0.0  10.0   5.3
+  river 3   6.2   1.9  10.3   5.2
+  river 5  10.2   4.6  11.2   5.3
+  river 7  15.9   8.6  11.2   6.0
+  river 9  24.2  11.9  10.8   6.3
+  river actions per player: {'build': 6.73, 'links laid': 4.42, 'link': 4.13, 'sell': 2.89, 'borrow': 1.37, 'scout': 1.2, 'upgrade': 0.57, 'pass': 0.1}
+  river buildings per player (established/not): {'colliery': '0.44/0.90', 'forge': '0.55/0.09', 'teahouse': '0.80/0.32', 'loom': '0.72/0.39', 'kiln': '0.10/0.16', 'glassworks': '0.93/0.41'} empty sites 23.2
+  rail  1  26.0  12.4   9.8   7.0
+  rail  3  32.0  15.2   7.1   6.1
+  rail  5  38.8  18.1   5.1   5.3
+  rail  7  42.7  21.4   3.4   4.8
+  rail  9  18.7  23.6   2.0   4.1
+  rail actions per player: {'links laid': 8.73, 'build': 5.85, 'link': 5.42, 'sell': 2.69, 'borrow': 1.64, 'upgrade': 1.17, 'scout': 0.82, 'pass': 0.41}
+  rail buildings per player (established/not): {'colliery': '1.45/0.01', 'forge': '0.94/0.04', 'teahouse': '0.86/0.28', 'loom': '1.27/0.49', 'kiln': '0.81/0.33', 'glassworks': '0.89/0.30'} empty sites 11.7
+per player: {'fuel market': 10.95, 'fuel own': 3.25, 'fuel rival': 2.14, 'fuel shipped': 3.58, 'goods sold': 4.79, 'notes': 5.08, 'ore market': 4.72, 'ore own': 2.08, 'ore rival': 0.9, 'ore shipped': 2.56, 'tea flask': 2.58, 'tea own': 1.85, 'tea rival': 0.91}
+
+=== 3 players, 100 games, greedy
+points: mean 100  winner 117  last 82 | after River 27
+wins by seat: [30, 28, 42]
+points per player from: {'links rail': 31.1, 'links river': 14.1, 'glassworks': 12.6, 'loom': 12.0, 'kiln': 11.4, 'teahouse': 7.0, 'forge': 5.7, 'colliery': 4.6, 'bonus': 1.6, 'unpaid': -0.4}
+  round  cash income fuel ore (averages, end of round)
+  river 1   8.8   0.0  10.0   4.3
+  river 3   5.9   2.1  10.5   4.2
+  river 5   9.7   4.9  11.0   4.4
+  river 7  16.9   8.9  11.1   5.6
+  river 9  26.4  12.8  10.2   5.7
+  river actions per player: {'build': 6.68, 'links laid': 4.5, 'link': 4.23, 'sell': 2.93, 'borrow': 1.37, 'scout': 1.16, 'upgrade': 0.51, 'pass': 0.11}
+  river buildings per player (established/not): {'colliery': '0.47/0.52', 'forge': '0.49/0.10', 'teahouse': '0.97/0.37', 'loom': '0.72/0.35', 'kiln': '0.11/0.10', 'glassworks': '1.03/0.51'} empty sites 32.5
+  rail  1  27.1  13.5   7.9   6.4
+  rail  3  34.0  16.2   3.8   4.7
+  rail  5  41.0  19.0   2.2   4.0
+  rail  7  40.6  22.2   0.7   3.6
+  rail  9  13.2  23.7   0.5   2.6
+  rail actions per player: {'links laid': 8.71, 'link': 5.59, 'build': 5.5, 'sell': 2.67, 'borrow': 1.71, 'scout': 1.01, 'upgrade': 0.99, 'pass': 0.53}
+  rail buildings per player (established/not): {'colliery': '1.01/0.01', 'forge': '0.85/0.02', 'teahouse': '1.06/0.36', 'loom': '1.12/0.31', 'kiln': '0.87/0.17', 'glassworks': '1.24/0.21'} empty sites 16.4
+per player: {'fuel market': 12.19, 'fuel own': 1.74, 'fuel rival': 2.09, 'fuel shipped': 2.79, 'goods sold': 5.17, 'notes': 5.15, 'ore market': 4.92, 'ore own': 1.54, 'ore rival': 0.99, 'ore shipped': 2.52, 'tea flask': 2.26, 'tea own': 1.8, 'tea rival': 1.7}
+
+=== 4 players, 100 games, greedy
+points: mean 87  winner 104  last 69 | after River 26
+wins by seat: [16, 29, 28, 27]
+points per player from: {'links rail': 26.4, 'loom': 14.0, 'links river': 13.7, 'kiln': 9.4, 'glassworks': 8.5, 'teahouse': 6.1, 'forge': 4.7, 'colliery': 3.5, 'bonus': 1.2, 'unpaid': -0.4}
+  round  cash income fuel ore (averages, end of round)
+  river 1   9.0   0.0  10.0   3.8
+  river 3   7.2   1.9  10.3   3.7
+  river 5  13.2   5.6  10.8   5.3
+  river 7  19.6   9.6  10.4   5.9
+  river actions per player: {'build': 5.88, 'links laid': 4.2, 'link': 3.88, 'sell': 2.59, 'borrow': 1.2, 'scout': 0.92, 'upgrade': 0.48, 'pass': 0.04}
+  river buildings per player (established/not): {'colliery': '0.42/0.39', 'forge': '0.47/0.08', 'teahouse': '0.89/0.30', 'loom': '0.84/0.37', 'kiln': '0.12/0.14', 'glassworks': '0.91/0.27'} empty sites 37.6
+  rail  1  28.0  11.5   7.2   6.3
+  rail  3  34.2  14.3   2.6   4.8
+  rail  5  41.5  16.8   0.9   3.7
+  rail  7  32.4  20.1   0.3   3.8
+  rail actions per player: {'links laid': 7.59, 'link': 5.01, 'build': 4.38, 'sell': 2.4, 'borrow': 1.75, 'scout': 1.06, 'upgrade': 0.77, 'pass': 0.63}
+  rail buildings per player (established/not): {'colliery': '0.72/0.01', 'forge': '0.70/0.01', 'teahouse': '0.88/0.25', 'loom': '1.29/0.24', 'kiln': '0.72/0.14', 'glassworks': '0.77/0.13'} empty sites 20.5
+per player: {'fuel market': 10.61, 'fuel own': 1.0, 'fuel rival': 1.9, 'fuel shipped': 2.21, 'goods sold': 4.63, 'notes': 5.45, 'ore market': 3.98, 'ore own': 0.92, 'ore rival': 0.96, 'ore shipped': 2.3, 'tea flask': 2.29, 'tea own': 1.3, 'tea rival': 1.66}
+
+Output of: paper_sim.py 2000 random (6,000 games, summary lines)
+=== 2 players, 2000 games, random
+points: mean -104  winner -80  last -129 | after River -10
+=== 3 players, 2000 games, random
+points: mean -103  winner -63  last -141 | after River -10
+=== 4 players, 2000 games, random
+points: mean -77  winner -32  last -117 | after River -5
