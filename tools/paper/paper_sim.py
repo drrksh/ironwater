@@ -178,7 +178,7 @@ class Game:
             g.hand[p].remove(a[1])
         elif k == "borrow":
             L = ECO["loans"]
-            if g.era == "rail" and g.round > g.R - L["closed_last_rail_rounds"]: return False
+            if a[1] > L["max_notes"] or g.era == "rail" and g.round > g.R - L["closed_last_rail_rounds"]: return False
             g.cash[p] += a[1] * L["cash_per_note"]; g.inc[p] += a[1] * L["income_per_note"]
             if g.inc[p] < ECO["income_min"]: return False
             g.log["notes"] += a[1]; g.hand[p].remove(a[2])
