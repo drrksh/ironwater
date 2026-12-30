@@ -29,6 +29,14 @@ For friends anywhere else, use a free Cloudflare quick tunnel. It needs no accou
 
 The address works while both windows stay open and changes each time. Anyone who has it can reach your game server, so share it only with people you want to play with. This step has not been tested by us, because the machine the game was built on could not reach Cloudflare.
 
+## Host it on the same VM as VANTA
+
+VANTA's Caddy already holds ports 80 and 443, so this adds Ironwater to it:
+
+    sudo bash setup-beside-vanta.sh
+
+It prints a permanent address such as `https://ironwater.<vm-ip>.sslip.io`. Run it again after `git pull`, and after every VANTA rebuild. Saved games are kept in a Docker volume.
+
 ## In a room
 
 - The person who makes the room chooses the number of players, puts bots in seats and can set a turn timer.

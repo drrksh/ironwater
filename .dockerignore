@@ -1,0 +1,9 @@
+.git
+.venv
+saves
+**/__pycache__
+**/*.pyc
+**/*.so
+**/*.pyd
+**/.build-stamp
+**/node_modules
