@@ -79,16 +79,18 @@ Two problems. Players borrowed 12 to 13 notes each per game, and Expert did the 
 
 The unpaid-interest change is for new players, who could otherwise fall into a hole of 16 lost points a round.
 
-After the change, with weights tuned again on the new numbers (1,000 games per player count):
+After the change, with weights tuned again on the new numbers (4,000 games per player count):
 
 | Per player | Before (2, 3, 4 players) | After (2, 3, 4 players) |
 | --- | --- | --- |
-| Notes borrowed | 12.5, 12.9, 12.3 | 5.4, 5.1, 5.5 |
-| Forges built in the River era | 1.7, 1.4, 1.1 | 1.1, 0.9, 0.7 |
-| Glassworks built in the River era | 0.2, 0.4, 0.3 | 0.5, 0.8, 0.5 |
-| Share of points from links | 39%, 41%, 41% | 44%, 46%, 46% |
+| Notes borrowed | 12.5, 12.9, 12.3 | 6.5, 5.8, 5.7 |
+| Forges built in the River era | 1.7, 1.4, 1.1 | 1.3, 1.2, 0.9 |
+| Glassworks built in the River era | 0.2, 0.4, 0.3 | 0.5, 0.6, 0.4 |
+| Share of points from links | 39%, 41%, 41% | 43%, 44%, 45% |
 
-SEATCHECK
+Seats after the change are fair at every player count. With 4 players the four seats won 24.0%, 25.0%, 25.1% and 25.9% of 4,000 games.
+
+One thing is still open. Master, the strongest bot, builds few looms: 0.4 per player in the River era and 0.3 in the Rail era, less than any other building (240 games). Looms are probably a little weak at the top level. It was left alone because any change to the numbers means training Master again. A good first try would be tier 2 and 3 looms at 2 cowries less.
 
 ## Phase 7: Master
 
