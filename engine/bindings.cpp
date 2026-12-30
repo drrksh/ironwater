@@ -4,6 +4,7 @@
 #include <pybind11/pybind11.h>
 #include <pybind11/stl.h>
 #include <chrono>
+#include <functional>
 #include <thread>
 #include "ironwater.hpp"
 #if __has_include("../bots/bots.hpp")

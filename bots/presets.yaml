@@ -1,0 +1,6 @@
+# The bots themselves, as the arena and server use them. `weights` names a file in this folder.
+bots:
+  random:  {kind: random, about: "Legal moves only. For testing."}
+  greedy:  {kind: greedy, about: "Looks at one action at a time."}
+  planner: {kind: planner, beam: 10, about: "Plans both actions of its turn."}
+  expert:  {kind: expert, iters: 300, about: "Tree search over many possible deals."}
