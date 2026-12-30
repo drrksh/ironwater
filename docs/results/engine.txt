@@ -1,0 +1,7 @@
+2 players: 33334 random games, 4458493 actions, problems: none
+3 players: 33334 random games, 6624800 actions, problems: none
+4 players: 33334 random games, 7949799 actions, problems: none
+total 100002
+2 players: 570,321 random games a minute, 1.3 million actions a second (one core, no checks)
+3 players: 346,117 random games a minute, 1.1 million actions a second (one core, no checks)
+4 players: 264,019 random games a minute, 1.0 million actions a second (one core, no checks)
