@@ -7,15 +7,8 @@ import argparse, json, math, sys, time
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-import yaml
+from bots import config
 from engine import core, data
-
-def config(name):
-    base, _, extra = name.partition(":"); P = yaml.safe_load((ROOT / "bots/presets.yaml").read_text())["bots"]
-    c = dict(P[base]); c.pop("about", None)
-    for kv in filter(None, extra.split(",")): k, v = kv.split("="); c[k] = float(v) if "." in v else int(v)
-    if isinstance(c.get("weights"), str): c["weights"] = yaml.safe_load((ROOT / "bots" / c["weights"]).read_text())["values"]
-    return c
 
 def wilson(w, n, z=1.96):
     p = w / n; d = 1 + z * z / n; m = (p + z * z / (2 * n)) / d; h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d

@@ -4,6 +4,7 @@ bots:
   greedy:  {kind: greedy, about: "Looks at one action at a time."}
   planner: {kind: planner, beam: 12, weights: weights_tuned.yaml, about: "Plans both actions of its turn."}
   expert:  {kind: expert, iters: 200, roll_rounds: 3, weights: weights_tuned.yaml, about: "Tree search over many possible deals."}
+  master:  {kind: expert, iters: 200, roll_rounds: 2, weights: weights_tuned.yaml, brain: master, about: "Expert's search with a trained network as its judge."}
 
 # What players can choose in the lobby. `noise` makes a bot sometimes prefer a slightly worse but still sensible move.
 levels:

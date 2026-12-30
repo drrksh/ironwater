@@ -30,7 +30,7 @@ def play(g):
         a = core.record(data, [dict(kind="planner", beam=6, noise=.7, weights=w)], tables(o.first), 10_000_000, o.threads, w)
         b = core.record(data, [dict(kind="expert", iters=o.iters, roll_rounds=2, weights=w)], tables(o.games), 20_000_000, o.threads, w); d = [np.concatenate(x) for x in zip(a, b)]
     else:
-        brain = core.Brain(data, net.flat().tolist(), w); d = core.record(data, [dict(kind="expert", iters=o.iters, roll_rounds=1, weights=w, brain=brain)], tables(o.games), (g + 2) * 10_000_000, o.threads, w)
+        brain = core.Brain(data, net.flat().tolist(), w); d = core.record(data, [dict(kind="expert", iters=o.iters, roll_rounds=2, weights=w, brain=brain)], tables(o.games), (g + 2) * 10_000_000, o.threads, w)
     tmp = W / "tmp.npz"; np.savez(tmp, *[x.astype(np.float16) if x.dtype == np.float32 and x.ndim > 1 else x for x in d]); tmp.rename(f); print(f"  generation {g}: {len(d[4])} positions in {time.time() - t:.0f} s", flush=True)
 
 def loss_of(net, batch):

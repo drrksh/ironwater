@@ -1,22 +1,19 @@
 """Bots, hints, explanations and post-game analysis. Everything here works from an Obs, never from the Game itself."""
 import os, secrets
 from pathlib import Path
-import yaml
+import bots
 from engine import *
 from engine import core, data
 from .words import describe, reason
 ROOT = Path(__file__).resolve().parents[1]
-_P = yaml.safe_load((ROOT / "bots/presets.yaml").read_text(encoding="utf-8"))
-CORES = max(1, min(4, (os.cpu_count() or 2) - 1))
-
-def _load(c):
-    c = {k: v for k, v in c.items() if k not in ("about", "label")}
-    if isinstance(c.get("weights"), str): c["weights"] = yaml.safe_load((ROOT / "bots" / c["weights"]).read_text(encoding="utf-8"))["values"]
-    if c["kind"] == "expert": c["threads"] = CORES
-    return c
-LEVELS = {k: _load(v) for k, v in _P["levels"].items()}
-LEVEL_INFO = {k: dict(label=v["label"], about=v["about"]) for k, v in _P["levels"].items()}
-WEIGHTS = _load(_P["bots"]["planner"]).get("weights") or list(core.WEIGHTS_HAND)
+_P = bots.presets(); CORES = max(1, min(4, (os.cpu_count() or 2) - 1))
+def _level(c): c = bots.ready(c); return dict(c, threads=CORES) if c["kind"] == "expert" else c
+LEVELS = {}
+for _k, _v in _P["levels"].items():
+    try: LEVELS[_k] = _level(_v)
+    except (RuntimeError, OSError) as e: print(f"The {_v['label']} bot is not available: {e}")      # the other bots still work
+LEVEL_INFO = {k: dict(label=v["label"], about=v["about"]) for k, v in _P["levels"].items() if k in LEVELS}
+WEIGHTS = bots.weights(_P["bots"]["planner"]["weights"])
 if os.environ.get("IW_FAST_BOTS"):                          # tests only: same bots, very short thinking time
     for c in LEVELS.values():
         if "ms" in c: c["ms"] = 40

@@ -1,0 +1,22 @@
+Bot: planner:noise=1.0,beam=8. Games per player count: 1500.
+
+2 players: average 107 points (spread 26), winner 118. Links bring 39% of points. 12.5 notes borrowed each.
+  wins by first turn order seat: 50.3% (47.8% to 52.9%), 49.7% (47.1% to 52.2%)   fair is 50.0%, chi-squared 0.1
+  River: built per player (established at era end) Colliery 1.17 (0.67), Forge 1.69 (1.52), Teahouse 0.36 (0.29), Loom 0.68 (0.46), Kiln 0.79 (0.55), Glassworks 0.22 (0.15)
+         actions per player build 4.9, link 3.7, upgrade 3.8, sell 1.5, borrow 2.6, scout 0.3, pass 0.1
+  Rail: built per player (established at era end) Colliery 1.63 (1.92), Forge 0.85 (1.70), Teahouse 0.89 (0.78), Loom 1.03 (1.19), Kiln 0.67 (1.23), Glassworks 0.38 (0.39)
+         actions per player build 5.4, link 5.1, upgrade 1.9, sell 2.1, borrow 2.4, scout 0.6, pass 0.5
+
+3 players: average 107 points (spread 25), winner 124. Links bring 41% of points. 12.9 notes borrowed each.
+  wins by first turn order seat: 34.7% (32.4% to 37.2%), 32.8% (30.5% to 35.2%), 32.5% (30.1% to 34.9%)   fair is 33.3%, chi-squared 1.3
+  River: built per player (established at era end) Colliery 1.01 (0.65), Forge 1.42 (1.24), Teahouse 0.50 (0.44), Loom 0.70 (0.46), Kiln 0.98 (0.72), Glassworks 0.37 (0.26)
+         actions per player build 5.0, link 4.0, upgrade 3.2, sell 1.7, borrow 2.6, scout 0.4, pass 0.1
+  Rail: built per player (established at era end) Colliery 1.31 (1.54), Forge 0.80 (1.49), Teahouse 0.86 (0.76), Loom 0.95 (1.08), Kiln 0.66 (1.37), Glassworks 0.42 (0.49)
+         actions per player build 5.0, link 4.9, upgrade 2.1, sell 2.0, borrow 2.5, scout 0.7, pass 0.8
+
+4 players: average 86 points (spread 24), winner 105. Links bring 41% of points. 12.3 notes borrowed each.
+  wins by first turn order seat: 26.9% (24.7% to 29.2%), 26.1% (24.0% to 28.4%), 23.5% (21.5% to 25.7%), 23.4% (21.3% to 25.6%)   fair is 25.0%, chi-squared 5.8
+  River: built per player (established at era end) Colliery 0.77 (0.55), Forge 1.10 (1.00), Teahouse 0.47 (0.42), Loom 0.71 (0.50), Kiln 0.99 (0.74), Glassworks 0.26 (0.19)
+         actions per player build 4.3, link 3.6, upgrade 2.6, sell 1.5, borrow 2.6, scout 0.3, pass 0.1
+  Rail: built per player (established at era end) Colliery 1.04 (1.18), Forge 0.73 (1.21), Teahouse 0.53 (0.47), Loom 0.77 (0.88), Kiln 0.52 (1.21), Glassworks 0.23 (0.26)
+         actions per player build 3.8, link 4.1, upgrade 2.2, sell 1.5, borrow 2.4, scout 0.8, pass 1.1

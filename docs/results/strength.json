@@ -1,0 +1,62 @@
+{
+ "data": "bb7ebf7ae40f",
+ "results": {
+  "Greedy v Random, 2 players": {
+   "games": 500,
+   "players": 2,
+   "win": 0.996,
+   "low": 0.9855,
+   "high": 1,
+   "fair": 0.5,
+   "elo": 958,
+   "elo_low": 733,
+   "elo_high": 1600,
+   "points": [
+    64.3,
+    -19.4
+   ],
+   "seconds": 0.3,
+   "stronger": true,
+   "a": "greedy",
+   "b": "random"
+  },
+  "Planner v Greedy, 2 players": {
+   "games": 500,
+   "players": 2,
+   "win": 0.94,
+   "low": 0.9156,
+   "high": 0.9609,
+   "fair": 0.5,
+   "elo": 478,
+   "elo_low": 414,
+   "elo_high": 556,
+   "points": [
+    127.6,
+    89.2
+   ],
+   "seconds": 3.6,
+   "stronger": true,
+   "a": "planner",
+   "b": "greedy"
+  },
+  "Expert v Planner, 2 players": {
+   "games": 500,
+   "players": 2,
+   "win": 0.928,
+   "low": 0.9019,
+   "high": 0.9512,
+   "fair": 0.5,
+   "elo": 444,
+   "elo_low": 385,
+   "elo_high": 516,
+   "points": [
+    147.7,
+    115.3
+   ],
+   "seconds": 355.7,
+   "stronger": true,
+   "a": "expert:iters=0,ms=40",
+   "b": "planner"
+  }
+ }
+}
