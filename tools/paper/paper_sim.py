@@ -277,7 +277,10 @@ class Game:
     def play(g, mode):
         stats = {}
         for era in ("river", "rail"):
-            if era == "rail": g.start_era("rail")
+            if era == "rail":
+                g.start_era("rail")
+                if ECO["market"]["restock_at_rail"]:
+                    for r in g.market: g.market[r] = max(g.market[r], ECO["market"][r]["start"])
             used = Counter()
             while g.round <= g.R:
                 for p in g.order:
@@ -292,7 +295,6 @@ class Game:
                     for p in range(g.n):
                         g.cash[p] += g.inc[p]
                         if g.cash[p] < 0: x = g.cash[p] * -ECO["unpaid_interest_points"]; g.pts[p] += x; g.src[p]["unpaid"] += x; g.cash[p] = 0
-                for r in g.market: g.market[r] = min(len(ECO["market"][r]["prices"]), g.market[r] + ECO["market"][r]["refill_per_round"])
                 stats[era, g.round] = (st.mean(g.cash), st.mean(g.inc), g.market["fuel"], g.market["ore"])
                 g.round += 1
             assert not any(g.hand) and not g.deck

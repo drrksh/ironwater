@@ -13,4 +13,4 @@ bonuses:
   contract: {name: Contract,        income: 2}
   caddy:    {name: Tea caddy,       flasks: 2}
   workshop: {name: Workshop visit,  free_upgrades: 1}
-house_link_value: 2
+house_link_value: 1

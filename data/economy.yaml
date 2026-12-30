@@ -1,5 +1,5 @@
 currency: cowries
-start_cash: 20
+start_cash: 22
 start_income: 0
 income_min: -8
 income_max: 30
@@ -9,8 +9,9 @@ actions_first_round: 1          # River era, round 1 only
 market:
   # Price of each unit, cheapest first. Buyers take the cheapest unit left.
   # start: units present at the beginning (the dearest ones). empty: price once sold out.
-  fuel: {prices: [2, 2, 2, 3, 3, 3, 4, 4, 4, 6, 6, 6], start: 10, empty: 8, refill_per_round: 1}
-  ore:  {prices: [3, 3, 3, 4, 4, 5, 5, 6, 7],          start: 7,  empty: 9, refill_per_round: 1}
+  fuel: {prices: [2, 2, 2, 3, 3, 3, 4, 4, 4, 6, 6, 6], start: 10, empty: 8}
+  ore:  {prices: [3, 3, 3, 4, 4, 5, 5, 6, 7],          start: 7,  empty: 9}
+  restock_at_rail: true         # at the start of the Rail era each market is topped back up to its start level
   porterage: 2                  # extra per unit when the site has no route to an open demand house
 opponent_tea_fee: 2             # paid to the owner per tea taken from someone else's teahouse
 links:
