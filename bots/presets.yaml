@@ -4,3 +4,9 @@ bots:
   greedy:  {kind: greedy, about: "Looks at one action at a time."}
   planner: {kind: planner, beam: 10, about: "Plans both actions of its turn."}
   expert:  {kind: expert, iters: 300, about: "Tree search over many possible deals."}
+
+# What players can choose in the lobby. `noise` makes a bot sometimes prefer a slightly worse but still sensible move.
+levels:
+  easy:   {label: Easy,   kind: greedy, noise: 2.0, about: "Thinks about one action at a time and misjudges things now and then."}
+  medium: {label: Medium, kind: planner, beam: 6, noise: 1.0, about: "Plans its whole turn, with some small slips."}
+  hard:   {label: Hard,   kind: expert, ms: 900, about: "Plays the game forward hundreds of times before each move."}
