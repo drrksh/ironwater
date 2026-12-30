@@ -57,6 +57,139 @@
    "stronger": true,
    "a": "expert:iters=0,ms=40",
    "b": "planner"
+  },
+  "Master v Expert, 2 players": {
+   "games": 500,
+   "players": 2,
+   "win": 0.642,
+   "low": 0.599,
+   "high": 0.6828,
+   "fair": 0.5,
+   "elo": 101,
+   "elo_low": 70,
+   "elo_high": 133,
+   "points": [
+    153.7,
+    146.6
+   ],
+   "seconds": 705.1,
+   "stronger": true,
+   "a": "master:iters=0,ms=40",
+   "b": "expert:iters=0,ms=40"
+  },
+  "Greedy v Random, 4 players": {
+   "games": 500,
+   "players": 4,
+   "win": 1.0,
+   "low": 0.9924,
+   "high": 1,
+   "fair": 0.5,
+   "elo": 1600,
+   "elo_low": 846,
+   "elo_high": 1600,
+   "points": [
+    64.1,
+    -10.0
+   ],
+   "seconds": 0.6,
+   "stronger": true,
+   "a": "greedy",
+   "b": "random"
+  },
+  "Planner v Greedy, 4 players": {
+   "games": 500,
+   "players": 4,
+   "win": 0.868,
+   "low": 0.8355,
+   "high": 0.8965,
+   "fair": 0.5,
+   "elo": 327,
+   "elo_low": 282,
+   "elo_high": 375,
+   "points": [
+    103.9,
+    83.0
+   ],
+   "seconds": 9.6,
+   "stronger": true,
+   "a": "planner",
+   "b": "greedy"
+  },
+  "Expert v Planner, 4 players": {
+   "games": 500,
+   "players": 4,
+   "win": 0.643,
+   "low": 0.5995,
+   "high": 0.6865,
+   "fair": 0.5,
+   "elo": 102,
+   "elo_low": 70,
+   "elo_high": 136,
+   "points": [
+    108.6,
+    101.8
+   ],
+   "seconds": 401.4,
+   "stronger": true,
+   "a": "expert:iters=0,ms=25",
+   "b": "planner"
+  },
+  "Master v Expert, 4 players": {
+   "games": 500,
+   "players": 4,
+   "win": 0.822,
+   "low": 0.7861,
+   "high": 0.8556,
+   "fair": 0.5,
+   "elo": 266,
+   "elo_low": 226,
+   "elo_high": 309,
+   "points": [
+    127.5,
+    112.8
+   ],
+   "seconds": 785.3,
+   "stronger": true,
+   "a": "master:iters=0,ms=25",
+   "b": "expert:iters=0,ms=25"
+  },
+  "Medium v Easy, 2 players": {
+   "games": 500,
+   "players": 2,
+   "win": 0.922,
+   "low": 0.8951,
+   "high": 0.9459,
+   "fair": 0.5,
+   "elo": 429,
+   "elo_low": 373,
+   "elo_high": 497,
+   "points": [
+    87.3,
+    42.3
+   ],
+   "seconds": 1.9,
+   "stronger": true,
+   "a": "level-medium",
+   "b": "level-easy"
+  },
+  "Hard v Medium, 2 players": {
+   "games": 500,
+   "players": 2,
+   "win": 0.994,
+   "low": 0.9825,
+   "high": 1,
+   "fair": 0.5,
+   "elo": 888,
+   "elo_low": 700,
+   "elo_high": 1600,
+   "points": [
+    144.6,
+    86.8
+   ],
+   "seconds": 354.2,
+   "stronger": true,
+   "a": "level-hard:ms=40",
+   "b": "level-medium"
   }
  }
 }

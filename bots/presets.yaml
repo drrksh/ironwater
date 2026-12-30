@@ -11,3 +11,4 @@ levels:
   easy:   {label: Easy,   kind: greedy, noise: 2.0, about: "Thinks about one action at a time and misjudges things now and then."}
   medium: {label: Medium, kind: planner, beam: 6, noise: 1.0, weights: weights_tuned.yaml, about: "Plans its whole turn, with some small slips."}
   hard:   {label: Hard,   kind: expert, ms: 900, roll_rounds: 3, weights: weights_tuned.yaml, about: "Plays the game forward hundreds of times before each move."}
+  master: {label: Master, kind: expert, ms: 1500, roll_rounds: 2, weights: weights_tuned.yaml, brain: master, about: "Hard, plus a network trained on its own games. It takes a little longer to think."}

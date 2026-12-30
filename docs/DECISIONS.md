@@ -94,3 +94,5 @@ SEATCHECK
 
 25. The network is small on purpose (32 numbers per town, two rounds of message passing), because it is asked for an opinion thousands of times per move. It is written out by hand in `bots/net.hpp`. The ONNX file is exported as well, and a test checks that PyTorch, ONNX and the C++ version give the same answers.
 26. The network predicts how far the Planner's estimate is from the final score, so it starts from what the Planner already knows.
+27. Master ships. After six generations of training (about 1.5 hours on two processor cores) it won 64.2% of 500 two player games against Expert at equal thinking time, with a 95% interval of 59.9% to 68.3%. The full table is in `docs/STRENGTH.md`. More training on a faster machine would probably make it stronger still.
+28. If the numbers in `data/` change, Master no longer fits the game. It then disappears from the lobby, and the other levels keep working.

@@ -44,7 +44,7 @@ The address works while both windows stay open and changes each time. Anyone who
 | Easy | One action at a time, with some misjudgements |
 | Medium | Plans both actions of its turn |
 | Hard | Plays the game forward hundreds of times before each move |
-MASTER_ROW
+| Master | Hard, plus a neural network trained on thousands of its own games |
 
 Bots see only what a person in their seat would see. How strong each one is, with the numbers behind it, is in `docs/STRENGTH.md`.
 
